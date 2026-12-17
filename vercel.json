@@ -1,0 +1,21 @@
+{
+  "rewrites": [
+    { "source": "/api/:path*", "destination": "https://ais-pre-4lygcbuwtx33mjratqyee7-945648528129.asia-southeast1.run.app/api/:path*" },
+    { "source": "/sitemap.xml", "destination": "https://ais-pre-4lygcbuwtx33mjratqyee7-945648528129.asia-southeast1.run.app/sitemap.xml" },
+    { "source": "/sitemap-pages.xml", "destination": "https://ais-pre-4lygcbuwtx33mjratqyee7-945648528129.asia-southeast1.run.app/sitemap-pages.xml" },
+    { "source": "/sitemap-products.xml", "destination": "https://ais-pre-4lygcbuwtx33mjratqyee7-945648528129.asia-southeast1.run.app/sitemap-products.xml" },
+    { "source": "/sitemap-pillars.xml", "destination": "https://ais-pre-4lygcbuwtx33mjratqyee7-945648528129.asia-southeast1.run.app/sitemap-pillars.xml" },
+    { "source": "/sitemap-guides.xml", "destination": "https://ais-pre-4lygcbuwtx33mjratqyee7-945648528129.asia-southeast1.run.app/sitemap-guides.xml" },
+    { "source": "/sitemap-legal.xml", "destination": "https://ais-pre-4lygcbuwtx33mjratqyee7-945648528129.asia-southeast1.run.app/sitemap-legal.xml" },
+    { "source": "/robots.txt", "destination": "https://ais-pre-4lygcbuwtx33mjratqyee7-945648528129.asia-southeast1.run.app/robots.txt" },
+    { "source": "/llms.txt", "destination": "https://ais-pre-4lygcbuwtx33mjratqyee7-945648528129.asia-southeast1.run.app/llms.txt" },
+    { "source": "/llms-full.txt", "destination": "https://ais-pre-4lygcbuwtx33mjratqyee7-945648528129.asia-southeast1.run.app/llms-full.txt" },
+    { "source": "/.well-known/nlweb.json", "destination": "https://ais-pre-4lygcbuwtx33mjratqyee7-945648528129.asia-southeast1.run.app/.well-known/nlweb.json" },
+    { "source": "/nlweb.json", "destination": "https://ais-pre-4lygcbuwtx33mjratqyee7-945648528129.asia-southeast1.run.app/nlweb.json" },
+    { "source": "/ask", "destination": "https://ais-pre-4lygcbuwtx33mjratqyee7-945648528129.asia-southeast1.run.app/ask" },
+    { "source": "/mcp", "destination": "https://ais-pre-4lygcbuwtx33mjratqyee7-945648528129.asia-southeast1.run.app/mcp" },
+    { "source": "/95517bf84ffd436da971fa90f2978842.txt", "destination": "https://ais-pre-4lygcbuwtx33mjratqyee7-945648528129.asia-southeast1.run.app/95517bf84ffd436da971fa90f2978842.txt" },
+    { "source": "/indexnow-key.txt", "destination": "https://ais-pre-4lygcbuwtx33mjratqyee7-945648528129.asia-southeast1.run.app/indexnow-key.txt" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}

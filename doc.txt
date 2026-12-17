@@ -1,0 +1,2026 @@
+Get Started with Upsellity
+Get Started with Upsellity
+Welcome to Upsellity 👋
+This guide will help you install the app, connect it to your store, and make your first upsell features live.
+________________
+
+
+Install Upsellity on Shopify
+Upsellity can be installed directly from the Shopify App Store and connected to your store within a few minutes.
+Once installed, you’ll be able to configure upsells, cross-sells, bundles, rewards, and cart optimization features designed to help increase your store’s Average Order Value (AOV).
+Steps
+1. Go to Shopify Admin → Apps
+2. Click Shopify App Store
+3. Search for Upsellity
+4. Click Install
+5. Review and approve permissions
+6. Choose a plan or start the free trial
+After installation, you’ll automatically be redirected to the Upsellity dashboard, where you can begin setting up your cart and storefront features.
+Estimated setup time: 2–5 minutes
+Tip: First-time users can follow the onboarding steps inside the dashboard to quickly activate their first feature.
+________________
+
+
+Enable Upsellity in Your Cart
+Before Upsellity Cart Drawer can appear on your storefront, the app needs to connect to your Shopify theme using the Upsellity Bridge.
+This is a one-time setup required for features such as:
+* Cart milestones
+* Free gifts
+* Promotional banners
+* Product recommendations
+Steps
+1. Open the Upsellity app from Shopify Admin
+2. On the dashboard, click Enable Upsellity Bridge
+3. Turn the App Embed toggle ON
+4. Click Save
+Once enabled, Upsellity will be able to display its Cart Drawer on your store.
+Note: This step only needs to be completed once unless your Shopify theme is changed.
+________________
+
+
+Change Cart Type to Page
+Some Shopify themes use different cart formats such as Drawer, Popup, or Page carts.
+Upsellity works best when the cart type is set to Page.
+Steps
+1. Go to Shopify Admin → Online Store → Themes
+2. Click Customize
+3. Open Theme Settings
+4. Select Cart
+5. Set cart type to Page
+6. Click Save
+Once updated, Upsellity will be able to replace or enhance your default Shopify cart with the Upsellity configured cart experience.
+👉 Configure your cart here: {Cart Drawer Link}
+Tip: If the cart still does not appear, refresh your storefront and ensure the Upsellity Bridge is enabled.
+________________
+
+
+How to Enable a Different Checkout Provider on Upsellity Cart Drawer
+Many Shopify stores use third-party checkout providers such as Razorpay Magic Checkout, GoKwik, or other custom checkout solutions instead of the default Shopify checkout.
+To maintain a consistent checkout experience for both merchants and customers, Upsellity includes a Checkout Integration feature inside the Cart Drawer.
+This feature allows your Upsellity cart drawer to continue using your existing checkout provider even after enabling the Upsellity AI Cart Drawer.
+Supported Checkout Providers
+Depending on your store setup, you can connect providers such as:
+* Shopify Native Checkout
+* Razorpay Magic Checkout
+* GoKwik
+* Other supported integrations (if available)
+This ensures customers are redirected to the same checkout flow they are already familiar with.
+How to Configure Checkout Integration
+Steps
+1. Go to: Upsellity → Cart Drawer
+2. Scroll to the: Checkout Integration section
+3. Under: Checkout Provider
+ select your preferred payment or checkout provider
+4. Click: Save
+Once saved, the Upsellity cart drawer will automatically use the selected checkout provider.
+Why Use Checkout Integration?
+Checkout Integration helps merchants:
+   * Keep the existing checkout experience unchanged
+   * Continue using optimized checkout providers
+   * Maintain customer familiarity and trust
+   * Reduce friction during checkout
+   * Avoid disrupting current payment flows
+This is especially useful for stores already optimized around providers like GoKwik or Razorpay.
+Example Use Case
+If your store already uses GoKwik Checkout and you enable the Upsellity Cart Drawer:
+   * Customers will still continue to the GoKwik checkout flow
+   * Your existing payment and conversion setup remains unchanged
+   * You get the benefits of Upsellity features without changing your checkout experience
+Important Note
+After changing the checkout provider:
+   * Click Save before testing
+   * Refresh your storefront cart if needed
+   * Make sure your checkout provider is already active on your Shopify store
+If the selected provider is not properly configured on Shopify, checkout redirection may not work correctly.
+
+
+________________
+
+
+How Does the Upsellity AI Free Trial Work?
+Upsellity AI offers a 10-day free trial that gives you access to all features available in the app without restrictions.
+During the trial period, you can fully explore and test the Upsellity experience on your Shopify store, including:
+   * AI Cart Drawer
+   * Frequently Bought Together (FBT)
+   * Upsell & Cross-sell Nudges
+   * Milestones & Rewards
+   * Free Gifts
+   * Product Recommendations
+   * Promotional Banners
+   * Rollout & A/B Testing Features
+   * Storefront Blocks
+   * Checkout Integrations
+   * And more
+This allows merchants to properly test different upsell strategies, customer experiences, and cart customizations before choosing a plan.
+What Can I Do During the Free Trial?
+You can:
+   * Configure all available features
+   * Test features on your live store
+   * Create multiple cart versions
+   * Add storefront blocks
+   * Use rollout and targeting features
+   * Experiment with upsell and cross-sell strategies
+   * Analyze how features fit your store experience
+The trial is designed to help you understand how Upsellity can improve:
+   * Average Order Value (AOV)
+   * Conversion rate
+   * Customer engagement
+   * Cart experience
+Are There Any Feature Limitations?
+No, The free trial provides access to the complete Upsellity experience so you can evaluate the app properly before upgrading.
+What Happens After the Trial Ends?
+Once the free trial ends:
+   * Your selected plan will begin (if chosen)
+   * Features may pause if no active plan is selected
+   * Your existing configurations remain saved unless removed manually
+You can continue using Upsellity by selecting the plan that best fits your store needs.
+
+
+________________
+
+
+Enable Discounts in Upsellity
+Upsellity uses Shopify’s automatic discount system to power features such as:
+   * Frequently Bought Together (FBT)
+   * Upsell & Cross-sell Offers
+   * Bundle Discounts
+   * Milestone Rewards
+   * Free Gift Promotions
+   * Cart-Based Offers
+To make these features work correctly, Upsellity requires permission to create and manage automatic discounts inside your Shopify store.
+Once enabled, Upsellity will automatically handle the discount logic for all supported features, so you do not need to manually create separate Shopify discounts for each offer or configuration.
+Why Is This Required?
+Many Upsellity features rely on Shopify discount rules to:
+   * Apply bundle discounts automatically
+   * Offer milestone rewards
+   * Add free gifts
+   * Show discounted upsell offers
+   * Handle feature-specific promotions
+Without enabling Upsellity Discounts, some offers may not function as expected.
+How to Enable Upsellity Discounts
+Steps
+   1. Go to: Upsellity → Dashboard
+   2. Locate: Upsellity App Discount
+   3. Click: Enable
+Once enabled, Upsellity will automatically manage required discounts for your configured features.
+What Happens After Enabling?
+After activation:
+   * Discounts are automatically generated when needed
+   * Features like FBT and milestone rewards work correctly
+   * Discount logic is managed in the background
+   * You can continue configuring offers normally inside Upsellity
+This creates a smoother setup experience and removes the need for manual discount creation.
+Important Note
+Upsellity only creates discounts required for the features you configure inside the app.
+If you disable Upsellity App Discount, discount-based features may stop functioning properly.
+
+
+
+
+
+
+
+
+
+
+Upsellity Cart Drawer
+Cart Features
+How to Configure Cart Features
+Upsellity includes multiple cart features such as:
+   * Promotional banners
+   * Free gifts
+   * Product recommendations
+   * Milestone rewards
+   * Coupon fields
+   * Shipping progress bars
+Each feature must be configured before it becomes visible to customers.
+Steps
+   1. Open Upsellity → Cart Drawer
+   2. Locate the feature you want to use
+   3. Click Configure
+   4. Adjust settings such as offers, messages, rules, or products
+   5. Click Save
+Once configured, the feature will automatically appear inside your store cart.
+Tip
+Combining multiple cart features together often creates a more engaging and higher-converting cart experience.
+Examples:
+   * Milestones + Free Gifts
+   * Product Recommendations + Upsells
+   * Shipping Progress Bar + Discounts
+Cart Not Showing on your store?
+If your cart is not appearing after configuration:
+👉 Check cart type here: {Change Cart Type Link}
+________________
+
+
+Cart Promotional Banner
+The Promotional Banner lets you display promotional messages, offers, or announcements directly inside the cart drawer.
+You can use:
+   * Images
+   * Videos (MP4, YouTube, Vimeo)
+   * Multiple slides (carousel)
+   * CTA buttons
+   * Auto-rotation
+How to Configure Promotional Banner
+Steps:
+   1. Inside Promotional Banner settings, click Add Slide
+   2. Upload image or video
+   3. Add:
+   * Slide title
+   * Description
+   * CTA button text
+   * Button link
+
+      4. Click Save
+
+You can:
+         * Edit slides anytime
+         * Delete slides
+         * Add multiple slides for carousel
+Carousel Settings
+You can customize how slides behave:
+Auto-Rotate Slides
+ Automatically cycles through slides.
+Show Dot Indicators
+ Displays navigation dots below the banner.
+Show Navigation Arrows
+ Displays left/right arrows.
+Best Use Cases
+Use Promotional Banner to:
+         * Promote limited-time offers
+         * Announce seasonal sales
+         * Highlight free shipping
+         * Promote bundles
+         * Drive traffic to collections
+         * Push clearance products
+________________
+
+
+Cart Milestones
+Cart Milestones lets you reward customers when their cart reaches specific value thresholds (e.g., discount, free shipping, gift).
+It encourages higher order value by showing progress toward rewards inside the cart.
+You can:
+         * Add up to 3 milestones
+         * Set cart value targets
+         * Assign rewards (discount, shipping, etc.)
+         * Show progress bar
+         * Recommend products to reach milestones
+How to Configure Cart Milestones
+         1. Go to Upsellity → Cart Drawer
+         2. Open Cart Milestones
+         3. Click Add Milestone (or Edit existing)
+         4. Set:
+         * Target cart value
+         * Reward type/value
+         * Milestone label/icon
+         5. Click Save
+
+You can:
+            * Edit milestones anytime
+            * Reorder milestones by value
+            * Disable or delete milestones
+Best Use Cases
+Use Cart Milestones to:
+            * Offer free shipping thresholds
+            * Give cart value discounts
+            * Unlock gifts at higher spend
+            * Encourage bundle purchases
+            * Increase AOV with tiered rewards
+________________
+
+
+🚚 Free Shipping Message
+Free Shipping Message displays a dynamic message in the cart to encourage customers to reach a target (e.g., free shipping, free gift, promotion).
+The message updates automatically based on cart value.
+You can use it to show:
+            * Free shipping thresholds
+            * Free gift eligibility
+            * Cart-value promotions
+            * Limited-time offers
+            * Important cart notices
+How to Configure Free Shipping Message
+            1. Go to Upsellity → Cart Drawer
+
+            2. Open Free Shipping Message
+
+            3. Set:
+
+               * Free shipping threshold amount
+               * Before threshold message
+               * After threshold message
+               * Achieved message
+
+                  4. Customize colors and icon (optional)
+
+                  5. Click Save
+Best Use Cases
+Use Free Shipping Message to:
+                     * Push customers to shipping threshold
+                     * Promote cart-value rewards
+                     * Highlight active offers/Free Gifts
+________________
+
+
+🎁 Cart Free Gifts
+Cart Free Gifts lets you offer free products that customers can unlock when their cart meets specific conditions.
+Customers can choose a free gift directly inside the cart when eligible.
+You can:
+                     * Offer gifts on cart value, quantity, or products
+                     * Let customers choose from multiple gifts
+                     * Create multiple gift offers
+How to Configure Free Gifts
+                     1. Go to Upsellity → Cart Drawer
+                     2. Open Free Gifts
+                     3. Click Add Free Gift (or Edit existing)
+                     4. Set:
+
+                        * Gift offer name
+                        * Trigger type
+                        * Trigger condition/value
+                        * Gift products (up to 3)
+                        1. Note: If only one gift product is added, it will be automatically added to the cart once the condition is met.
+                        5. Click Save
+Best Use Cases
+Use Free Gifts to:
+                        * Offer gift above cart value
+                        * Reward bundle purchases
+                        * Promote slow-moving products
+                        * Increase average order value
+                        * Run seasonal gift promotions
+                        * Incentivize specific product purchases
+
+
+________________
+
+
+Cart Product Recommendations
+Product Recommendations shows suggested products inside the cart drawer to encourage additional purchases.
+Customers can add recommended items directly from the cart.
+You can:
+                        * Show related, Complimentary or manual products
+                        * Allow quick add-to-cart
+How to Configure Product Recommendations
+                        1. Go to Upsellity → Cart Drawer
+                        2. Open Product Recommendations
+                        3. Set:
+
+                           * Section title
+                           * Maximum products to show
+                           * Layout
+                           * Recommendation type (Related, Complimentary or Manual)
+
+                              4. Select products to recommend (If You Choose Manual)
+                              5. Click Save
+Best Use Cases
+Use Product Recommendations to:
+                              * Cross-sell complementary items
+                              * Promote add-ons or accessories
+                              * Surface popular products
+                              * Increase AOV
+                              * Highlight discounted items
+                              * Encourage impulse buys
+________________
+
+
+Cart Savings Display
+Savings Display shows customers how much they saved on their purchase directly in the cart.
+It reinforces discounts and encourages checkout by highlighting value.
+How to Configure Savings Display
+                              1. Go to Upsellity → Cart Drawer
+                              2. Open Savings Display
+                              3. Set:
+
+                                 * Message
+                                 * Position
+                                 * Colors (optional)
+
+                                    4. Click Save
+Best Use Cases
+Use Savings Display to:
+                                    * Highlight discounts applied
+                                    * Reinforce deal value
+                                    * Increase checkout confidence
+                                    * Emphasize bundle savings
+                                    * Show promotional savings
+________________
+
+
+Cart Coupon Code Field
+Coupon Code Field allows customers to enter and apply discount codes directly in the cart drawer.
+t can also automatically apply the best available discount and display available offers.
+How to Configure Coupon Code Field
+                                    1. Go to Upsellity → Cart Drawer
+                                    2. Open Coupon Code Field
+                                    3. Set:
+
+                                       * Placeholder text
+                                       * Button text
+                                       * Success & error messages
+                                       * Auto-apply option (optional)
+                                       * Show offers option (optional)
+
+                                          4. Click Save
+Best Use Cases
+Use Coupon Code Field to:
+                                          * Surface available discounts
+                                          * Auto-apply best offers
+                                          * Improve conversion rate
+________________
+
+
+Cart Free Shipping Progress Bar
+Free Shipping Progress Bar shows customers how close they are to unlocking free shipping directly in the cart.
+It updates automatically as cart value or item count increases.
+How to Configure Free Shipping Progress Bar
+                                          1. Go to Upsellity → Cart Drawer
+                                          2. Open Free Shipping Progress Bar
+                                          3. Set:
+
+                                             * Threshold mode
+                                             * Threshold amount
+                                             * Messages
+                                             * Colors (optional)
+
+                                                4. Click Save
+Threshold Settings
+Threshold Mode
+                                                * Cart Total Amount — based on cart value
+                                                * Item Count — based on number of items
+Free Shipping Threshold Amount
+Target value or quantity required to unlock free shipping.
+Best Use Cases
+Use Free Shipping Progress Bar to:
+                                                * Push customers to shipping threshold
+                                                * Increase cart value
+                                                * Encourage adding items
+                                                * Reinforce free shipping incentive
+                                                * Reduce cart abandonment
+________________
+
+
+Cart Totals
+Cart Totals displays a detailed price summary inside the cart drawer, including subtotal, discounts, and final total.
+It helps customers clearly understand pricing and savings before checkout.
+How to Configure Cart Totals
+                                                1. Go to Upsellity → Cart Drawer
+                                                2. Open Cart Totals
+                                                3. Select display options
+                                                4. Customize labels (optional)
+                                                5. Click Save
+
+Best Use Cases
+Use Cart Totals to:
+                                                   * Show transparent pricing
+                                                   * Highlight savings clearly
+                                                   * Reinforce discounts
+                                                   * Reduce checkout confusion
+                                                   * Build purchase confidence
+________________
+
+
+Enable or Disable Cart Features
+Upsellity allows you to enable or disable cart features anytime without removing their configuration.
+This is useful when testing promotions, seasonal offers, or different upsell strategies.
+Steps
+                                                   1. Go to Upsellity → Cart Drawer
+                                                   2. Locate the feature you want to manage
+                                                   3. Click Enable or Disable
+                                                   4. Click Save
+Disabled features can be re-enabled anytime without needing to configure them again.
+
+
+
+
+
+
+
+
+Upsellity Block Features
+Blocks Feature Help Center
+How to Add Blocks on Your Store
+Upsellity blocks allow you to display promotions, recommendations, and upsell offers directly on your storefront.
+Blocks can be placed on:
+                                                   * Homepage sections
+                                                   * Product pages
+                                                   * Collection pages
+                                                   * Cart pages
+                                                   * Custom theme sections
+Steps
+                                                   1. Go to Shopify Admin → Online Store → Themes
+                                                   2. Click Customize
+                                                   3. Open the page where you want to place the block
+                                                   4. Click + Add Block
+                                                   5. Go to Apps
+                                                   6. Select the Upsellity block you want to add
+                                                   7. Click Save
+Your selected block will now appear on your storefront.
+Important:
+Blocks must first be configured inside the Upsellity app before they can display correctly on your store.
+👉 Configure blocks here: {Block Configuration Link}
+________________
+
+
+Promotional Banner Block
+Promotional Banner Block lets you display promotional banners, announcements, or videos anywhere on your storefront using Shopify theme blocks.
+It is ideal for highlighting:
+                                                   * Sales and offers
+                                                   * Product launches
+                                                   * Seasonal campaigns
+                                                   * Brand videos
+                                                   * Collection promotions
+                                                   * Important announcements
+You can place the banner on:
+                                                   * Home page
+                                                   * Product pages
+                                                   * Collection pages
+                                                   * Any section that supports Shopify app blocks
+Features Available
+With Promotional Banner Block, you can:
+                                                   * Add image banners
+                                                   * Add video banners
+                                                   * Create multiple slides (carousel)
+                                                   * Add CTA buttons and links
+                                                   * Enable auto-rotation
+                                                   * Show navigation arrows and dots
+                                                   * Create multiple configurations using Configuration IDs
+How to Configure Promotional Banner Block
+Steps
+                                                   1. Go to: Upsellity → Blocks → Promotional Banner
+                                                   2. Click: Create New Configuration
+                                                   3. Create and save your:
+                                                   * Configuration Name
+                                                   * Configuration ID
+                                                   4. Click: Add Slide
+                                                   5. Configure the slide:
+                                                   * Media URL (image/video)
+                                                   * Slide title
+                                                   * Description
+                                                   * CTA button text
+                                                   * CTA button link
+                                                   6. Click Save Settings
+You can repeat the process to add multiple slides and create a carousel banner experience.
+Media Source (Important)
+Promotional Banner Block uses a Media URL, not direct file upload.
+You can use:
+                                                   * Shopify Files URL
+                                                   * YouTube video links
+                                                   * Vimeo links
+                                                   * Public image/video CDN URLs
+How to Upload Media Using Shopify Files
+Steps
+                                                   1. Go to: Shopify Admin → Content → Files
+                                                   2. Upload your image or video
+                                                   3. Copy the generated file URL
+                                                   4. Paste the URL into the: Media URL field inside Upsellity
+How to Add Promotional Banner Block on Your Store
+After creating the configuration, you must add the block inside your Shopify theme.
+Steps
+                                                   1. Go to: Online Store → Themes → Customize
+                                                   2. Open the page or section where you want the banner
+                                                   3. Click: + Add Block
+                                                   4. Select: Upsellity → Promotional Banner
+                                                   5. Paste the: Configuration ID you created earlier
+                                                   6. Click Save
+The banner will now appear on your storefront.
+Why Use Configuration IDs?
+Configuration IDs allow you to create multiple banner setups for different pages or campaigns.
+Example:
+                                                   * Homepage banner
+                                                   * Collection page banner
+                                                   * Seasonal sale banner
+                                                   * Product-specific promotion banner
+Each configuration can have its own slides, videos, styling, and messaging.
+Best Use Cases
+Use Promotional Banner Block to:
+                                                   * Promote sales on homepage
+                                                   * Announce launches or events
+                                                   * Showcase product videos
+                                                   * Highlight seasonal campaigns
+                                                   * Drive traffic to collections
+                                                   * Promote limited-time offers
+                                                   * Display important store announcements
+Pro Tip
+For better engagement:
+                                                   * Use short videos or animated banners
+                                                   * Place banners near high-traffic sections
+                                                   * Add clear CTA buttons
+                                                   * Use carousel mode for multiple promotions
+This helps improve visibility and increase customer interaction with your offers.
+________________
+
+
+Milestone Block
+Milestone Block shows customers rewards they can unlock by reaching specific cart values directly on your storefront.
+It encourages shoppers to add more items before they leave or open the cart.
+You can:
+                                                   * Show up to 3 milestones
+                                                   * Display rewards (discount, shipping, gift)
+                                                   * Recommend products to reach milestones
+                                                   * Place anywhere on storefront
+How to Configure Milestone Block
+                                                   1. Go to Upsellity → Blocks → Milestone
+                                                   2. Click Add Milestone
+                                                   3. Set:
+                                                   * Milestone title
+                                                   * Target amount
+                                                   * Reward type
+                                                   * Messages
+                                                   4. Click Save
+
+You can:
+                                                      * Add up to 3 milestones
+                                                      * Edit or delete milestones
+                                                      * Customize colors
+                                                      * Enable/disable block
+Placement on Storefront
+Add the Milestone block anywhere in your theme:
+                                                      1. Go to Online Store → Themes → Customize
+                                                      2. Open desired page/section
+                                                      3. Click Add Block
+                                                      4. Select Upsellity → Milestone
+                                                      5. Save
+Upsell Recommendations (Optional)
+You can show recommended products when a milestone is locked to help customers reach it.
+Options:
+                                                      * Collection
+                                                      * All products
+                                                      * None
+Customers clicking a locked milestone will see suggested products.
+Best Use Cases
+Use Milestone Block to:
+                                                      * Retarget browsing shoppers
+                                                      * Encourage higher cart value before exit
+                                                      * Promote free shipping thresholds
+                                                      * Highlight rewards across pages
+                                                      * Push bundle or tiered offers
+                                                      * Prevent cart abandonment
+________________
+
+
+Gifting Block
+Gifting Block lets you display free gift offers on your storefront and allow customers to unlock gifts when they meet specific conditions.
+It also informs shoppers about active gift promotions while they browse.
+You can:
+                                                      * Offer gifts based on spend, quantity, or products
+                                                      * Let customers choose from multiple gifts
+                                                      * Display gift offers across pages
+                                                      * Place anywhere on storefront
+How to Configure Gifting Block
+                                                      1. Go to Upsellity → Blocks → Gifting
+                                                      2. Click Add Free Gift
+                                                      3. Set:
+                                                      * Gift offer name
+                                                      * Trigger type
+                                                      * Trigger condition/value
+                                                      * Gift products (up to 3)
+                                                      4. Click Save
+You can:
+                                                      * Add multiple gift offers
+                                                      * Edit or delete offers
+                                                      * Enable/disable block
+Gift Selection Behavior
+                                                      * If one gift product is configured → it is automatically added when the condition is met.
+
+                                                      * If multiple gift products are configured → customers can choose the gift that they want
+Placement on Storefront
+Add the Gifting block anywhere in your theme:
+                                                         1. Go to Online Store → Themes → Customize
+                                                         2. Open desired page/section
+                                                         3. Click Add Block
+                                                         4. Select Upsellity → Gifting
+                                                         5. Save
+Best Use Cases
+Use Gifting Block to:
+                                                         * Announce gift promotions site-wide
+                                                         * Encourage higher cart value
+                                                         * Promote seasonal gifts
+                                                         * Reward bundle purchases
+                                                         * Highlight limited-time offers
+                                                         * Increase conversion with incentives
+________________
+
+
+Frequently Bought Together (FBT) Block
+Frequently Bought Together (FBT) shows products commonly purchased together on product pages, encouraging customers to buy bundles instead of single items.
+It increases order value while offering customers better bundle pricing.
+You can:
+                                                         * Show bundle recommendations on product pages
+                                                         * Use manual or AI recommendations
+                                                         * Apply bundle discounts automatically
+                                                         * Show total bundle price
+                                                         * Let customers add all items at once
+How to Configure FBT Block
+                                                         1. Go to Upsellity → Blocks → Frequently Bought Together
+                                                         2. Set:
+                                                         * Section title
+                                                         * Recommendation type
+                                                         * Products and rules
+                                                         * Display settings
+                                                         3. Click Save
+Product Targeting
+You can show FBT bundles on:
+                                                         * All products
+                                                         * Specific products
+                                                         * Selected rules
+This controls where bundles appear on your store.
+Bundle Discount
+FBT can apply automatic bundle discounts at checkout.
+After activation:
+                                                         * A Shopify automatic discount is created
+                                                         * Bundle pricing applies automatically
+                                                         * No coupon needed
+Placement on Storefront
+FBT block appears on product pages where added.
+To place it:
+                                                         1. Go to Online Store → Themes → Customize
+                                                         2. Open Product page
+                                                         3. Click Add Block
+                                                         4. Select Upsellity → Frequently Bought Together
+                                                         5. Save
+Best Use Cases
+Use FBT Block to:
+                                                         * Sell complementary products together
+                                                         * Increase bundle purchases
+                                                         * Offer bundle discounts
+                                                         * Improve product discovery
+                                                         * Raise average order value
+                                                         * Simplify multi-item buying
+________________
+
+
+Nudge Upsell Block
+Nudge Upsell shows a popup suggesting a better or higher-value product when customers add an item to cart or proceed to checkout.
+It encourages shoppers to upgrade to a premium or more suitable option before purchase.
+You can:
+                                                         * Suggest upgraded or premium products
+                                                         * Trigger on Add-to-Cart or Checkout
+                                                         * Target specific products or collections
+                                                         * Show popup with alternatives
+                                                         * Let customers replace item instantly
+How to Configure Nudge Upsell
+                                                         1. Go to Upsellity → Blocks → Nudge Upsell
+                                                         2. Click Add Rule
+                                                         3. Set:
+                                                         * When to show (target products)
+                                                         * Trigger point
+                                                         * Products to show
+                                                         4. Click Save
+You can:
+                                                         * Create multiple rules
+                                                         * Target different products
+                                                         * Show different upsell options
+                                                         * Edit or delete rules
+Targeting Options
+You can show upsell when:
+                                                         * Specific product is added
+                                                         * Products in a collection are added
+                                                         * Any product is added
+Trigger Points
+Choose when popup appears:
+                                                         * Add to Cart — immediately after item added
+                                                         * Checkout — before checkout starts
+Upsell Products
+Select products to suggest as alternatives.
+
+These should be:
+                                                         * Higher-value versions
+                                                         * Premium variants
+                                                         * Larger packs
+                                                         * Better bundles
+Customers can replace their selection directly from the popup.
+Best Use Cases
+Use Nudge Upsell to:
+                                                         * Upgrade to premium version
+                                                         * Suggest larger size or pack
+                                                         * Replace basic with deluxe
+                                                         * Increase product value
+                                                         * Promote higher-margin items
+                                                         * Encourage better choice
+________________
+
+
+Nudge Cross-sell Block
+Cross-Sell shows a popup suggesting complementary products when customers add an item to cart or proceed to checkout.
+It encourages shoppers to add related items that go well with their selection.
+You can:
+                                                         * Suggest complementary products
+                                                         * Trigger on Add-to-Cart or Checkout
+                                                         * Target specific products or collections
+                                                         * Let customers add multiple items
+                                                         * Increase basket size instantly
+How to Configure Cross-Sell Block
+                                                         1. Go to Upsellity → Blocks → Cross-Sell
+                                                         2. Click Add Rule
+                                                         3. Set:
+                                                         * When to show (target products)
+                                                         * Trigger point
+                                                         * Products to show
+                                                         4. Click Save
+You can:
+                                                         * Create multiple cross-sell rules
+                                                         * Target different products
+                                                         * Suggest multiple add-ons
+                                                         * Edit or delete rules
+Targeting Options
+You can show cross-sell when:
+                                                         * Specific product is added
+                                                         * Products in a collection are added
+                                                         * Any product is added
+Trigger Points
+Choose when popup appears:
+                                                         * Add to Cart — immediately after item added
+                                                         * Checkout — before checkout starts
+Cross-sell Products
+Select products that complement the main item.
+Customers can select multiple and add together.
+Typical cross-sell items:
+                                                         * Accessories
+                                                         * Add-ons
+                                                         * Consumables
+                                                         * Matching items
+                                                         * Protection or service items
+Best Use Cases
+Use Cross-Sell to:
+                                                         * Add accessories with main product
+                                                         * Increase bundle size
+                                                         * Promote add-ons
+                                                         * Encourage complete purchase
+                                                         * Raise average order value
+                                                         * Improve shopping convenience
+Upsell vs Cross-sell
+                                                         * Upsell: upgrade to better version
+                                                         * Cross-sell: add related items
+
+
+________________
+
+
+Enable or Disable Store Blocks
+Store blocks can also be enabled or disabled depending on your campaign or promotional strategy.
+For example, you may want to temporarily pause:
+                                                         * Seasonal banners
+                                                         * Limited-time gift offers
+                                                         * Homepage promotions
+Steps
+                                                         1. Go to Upsellity → Blocks
+                                                         2. Select the block you want to manage
+                                                         3. Click Enable or Disable
+                                                         4. Click Save
+Once disabled, the block will no longer appear on your storefront.
+You can enable it again anytime without losing your previous configuration.
+
+
+
+
+
+
+Price and Support
+Price and Support
+How Does the Upsellity AI Free Trial Work?
+Upsellity AI offers a 10-day free trial that gives you access to all features available in the app without restrictions.
+During the trial period, you can fully explore and test the Upsellity experience on your Shopify store, including:
+                                                         * AI Cart Drawer
+                                                         * Frequently Bought Together (FBT)
+                                                         * Upsell & Cross-sell Nudges
+                                                         * Milestones & Rewards
+                                                         * Free Gifts
+                                                         * Product Recommendations
+                                                         * Promotional Banners
+                                                         * Rollout & A/B Testing Features
+                                                         * Storefront Blocks
+                                                         * Checkout Integrations
+                                                         * And more
+This allows merchants to properly test different upsell strategies, customer experiences, and cart customizations before choosing a plan.
+What Can I Do During the Free Trial?
+You can:
+                                                         * Configure all available features
+                                                         * Test features on your live store
+                                                         * Create multiple cart versions
+                                                         * Add storefront blocks
+                                                         * Use rollout and targeting features
+                                                         * Experiment with upsell and cross-sell strategies
+                                                         * Analyze how features fit your store experience
+The trial is designed to help you understand how Upsellity can improve:
+                                                         * Average Order Value (AOV)
+                                                         * Conversion rate
+                                                         * Customer engagement
+                                                         * Cart experience
+Are There Any Feature Limitations?
+No, The free trial provides access to the complete Upsellity experience so you can evaluate the app properly before upgrading.
+What Happens After the Trial Ends?
+Once the free trial ends:
+                                                         * Your selected plan will begin (if chosen)
+                                                         * Features may pause if no active plan is selected
+                                                         * Your existing configurations remain saved unless removed manually
+You can continue using Upsellity by selecting the plan that best fits your store needs.
+________________
+
+
+How Does Upsellity Pricing Work?
+Upsellity keeps pricing simple.
+Instead of splitting features across multiple expensive plans, Upsellity offers a single universal plan that gives you access to the complete platform, including all 25+ features, AI tools, rollout systems, cart customization, gifting, milestones, FBT, nudges, and more.
+There are no feature restrictions, hidden upgrades, or pricing increases as your business grows.
+Whether you are a small store testing upsells or a high-volume brand optimizing conversions, you get the same full-feature experience.
+What’s Included in the Plan?
+With Upsellity, you get access to:
+                                                         * All Cart Drawer features
+                                                         * All Storefront Blocks
+                                                         * AI Product Recommendations
+                                                         * Frequently Bought Together (FBT)
+                                                         * Upsell & Cross-sell Nudges
+                                                         * Cart Milestones & Rewards
+                                                         * Free Gift Campaigns
+                                                         * Rollout & A/B Testing
+                                                         * Customer Segment Targeting
+                                                         * Native Discount Engine
+                                                         * Checkout Integrations
+                                                         * Unlimited Version Creation
+                                                         * Unlimited Orders
+                                                         * Ongoing Feature Updates
+Everything is included in one plan without needing additional add-ons.
+Free Trial
+Upsellity includes a 10-day free trial with full access to the complete suite.
+During the trial, you can:
+                                                         * Test all features
+                                                         * Configure your cart and blocks
+                                                         * Run upsell campaigns
+                                                         * Create milestones and gifting flows
+                                                         * Explore AI recommendations
+                                                         * Use rollout and targeting features
+There are no locked features during the trial period.
+Monthly & Annual Pricing
+Upsellity offers both monthly and annual billing options.
+Monthly Plan - 64$ 
+Perfect for stores getting started or testing new conversion strategies.
+Annual Plan - 703$
+The annual plan offers additional savings compared to monthly billing.
+By choosing yearly billing, merchants effectively save the equivalent of around 40+ days of Upsellity usage compared to paying monthly throughout the year.
+Why Upsellity Uses a Single Plan
+Many upsell apps lock important features behind higher tiers or increase pricing as your store grows.
+Upsellity is designed differently.
+The goal is to give merchants access to the complete growth toolkit from day one, so you can focus on increasing revenue instead of worrying about plan limitations.
+This means:
+                                                         * No feature gating
+                                                         * No forced upgrades
+                                                         * No per-feature pricing
+                                                         * No scaling penalties as orders grow
+You get the full power of Upsellity at one predictable price.
+Best For
+Upsellity pricing works especially well for:
+                                                         * Growing Shopify brands
+                                                         * Stores scaling with ads
+                                                         * Merchants testing offers frequently
+                                                         * Brands running A/B experiments
+                                                         * Stores focused on increasing AOV
+                                                         * Teams wanting multiple upsell strategies in one app
+This makes Upsellity a cost-effective alternative to using multiple separate upsell apps together.
+
+
+________________
+
+
+
+
+How Do I Uninstall the Upsellity App?
+You can uninstall Upsellity at any time directly from your Shopify admin panel. Once the app is removed, all Upsellity features will stop running on your store.
+Uninstalling the app will not affect your Shopify checkout, theme functionality, or other apps installed on your store.
+Steps to Uninstall
+                                                         1. Go to Shopify Admin
+                                                         2. Click Apps
+                                                         3. Locate Upsellity in your installed apps list
+                                                         4. Click the ⋯ (three dots) next to the app
+                                                         5. Select Uninstall
+                                                         6. Confirm the uninstall request
+Once the uninstall is complete, Upsellity will be removed from your store.
+Tip: If you are uninstalling the app temporarily, you can reinstall it later from the Shopify App Store.
+________________
+
+
+What Happens to My Store After Uninstalling Upsellity?
+When Upsellity is uninstalled, all Upsellity-powered features will automatically stop appearing on your storefront.
+This includes features such as:
+                                                         * Cart drawer enhancements
+                                                         * Upsell and cross-sell nudges
+                                                         * Promotional banners
+                                                         * Product recommendation blocks
+                                                         * Free gift offers
+                                                         * Cart milestones and progress bars
+Your Shopify store will simply return to its default cart and theme behavior.
+Upsellity is designed to work safely with Shopify themes, so uninstalling the app will not affect your checkout process or existing store functionality.
+If you decide to reinstall Upsellity later, you can set up your cart features and blocks again from the app dashboard.
+Note: If you made custom placements of Upsellity blocks inside your theme editor, you may want to remove those blocks manually after uninstalling.
+________________
+
+
+How Can I Contact Upsellity Support?
+If you need assistance with setup, configuration, or troubleshooting, the Upsellity support team is available to help.
+You can reach our team through the following channels:
+Live Chat
+You can access live chat support directly inside the Upsellity app or on our website.
+This is the fastest way to get help with setup questions or configuration issues.
+Email Support
+You can also contact us by email at:
+support@upsellity.com
+Our team will review your request and respond as soon as possible.
+Tip: When contacting support, include your store URL and a short description of the issue so we can assist you faster.
+
+
+________________
+
+
+
+
+
+
+
+
+Utilize Upsellity Features
+In Depth Questions
+How to Set Up Unlock Rewards in Cart Milestones
+Unlock Rewards is a smart upsell recommendation feature inside Cart Milestones that helps customers reach the next reward faster.
+When a customer is close to unlocking a milestone reward, Upsellity automatically recommends products around the remaining cart value needed to unlock it.
+For example:
+                                                         * If a customer is ₹120 away from unlocking a free gift or discount,
+                                                         * Upsellity can recommend products priced around ₹120 or higher,
+                                                         * Helping customers quickly reach the milestone.
+This creates a smoother shopping experience while naturally increasing Average Order Value (AOV).
+How Unlock Rewards Works
+When customers click on the unlock rewards button, a product recommendation carousel appears directly inside the milestone section.
+These recommendations are selected based on:
+                                                         * Remaining amount needed to unlock the reward
+                                                         * Product eligibility settings
+                                                         * Selected collection or All Products on your store
+Customers can instantly add recommended items to their cart without leaving the cart drawer.
+How to Configure Unlock Rewards
+Steps
+                                                         1. Go to Upsellity → Cart Drawer → Cart Milestones
+                                                         2. Click Add Milestone or edit an existing milestone
+                                                         3. Scroll down to Product Recommendations (Upsell)
+You will see the following options:
+                                                         * Collection
+                                                         * All Products
+                                                         * None (No product recommendations)
+Eligibility Source Options
+Collection
+Show recommendations only from a selected Shopify collection.
+Best for:
+                                                         * Category-specific upsells
+                                                         * Seasonal collections
+                                                         * Targeted product recommendations
+Example:
+Only recommend products from:
+                                                         * Accessories
+                                                         * Skincare
+                                                         * Winter Collection
+All Products
+Allow Upsellity to recommend products from your entire store catalog.
+Best for:
+                                                         * General upselling
+                                                         * Stores with smaller catalogs
+                                                         * Broad product discovery
+Products are typically shown based on the remaining milestone amount.
+None
+Disables Unlock Reward recommendations for that milestone.
+Customers will still see milestone progress, but no suggested products will appear.
+Upsell Text Customization
+You can also customize the text shown inside the Unlock Reward section.
+Options include:
+                                                         * View All Link Text
+                                                         * Unlock Button Text
+                                                         * Recommendation header text
+This helps match the experience with your store branding and campaign messaging.
+Example:
+                                                         * “Unlock Reward”
+                                                         * “Complete Your Bundle”
+                                                         * “Add More & Save”
+Best Use Cases
+Use Unlock Rewards to:
+                                                         * Help customers reach free shipping faster
+                                                         * Increase cart value naturally
+                                                         * Promote lower-priced add-on products
+                                                         * Reduce cart abandonment
+                                                         * Improve milestone engagement
+                                                         * Encourage impulse purchases
+________________
+
+
+How to Add Videos in The Cart Drawer
+Upsellity allows you to display videos directly inside the cart drawer using the Promotional Banner feature.
+This is useful for:
+                                                         * Product promotions
+                                                         * Brand videos
+                                                         * Seasonal campaigns
+                                                         * Launch announcements
+                                                         * Limited-time offers
+                                                         * Educational or demo videos
+Videos can be added as standalone slides or combined with image banners to create a carousel experience inside the cart.
+Supported Video Sources
+You can add videos using:
+                                                         * YouTube links
+                                                         * Vimeo links
+                                                         * Direct MP4 video URLs
+                                                         * Shopify Files URLs
+How to Configure Videos in Cart Promotional Banner
+Steps
+                                                         1. Go to Upsellity → Cart Drawer
+                                                         2. Open Promotional Banner
+                                                         3. Click Configure
+                                                         4. Inside the Slides section, click Add Slide
+                                                         5. Paste your video URL into the Media URL field
+You can use:
+                                                         * YouTube video links
+                                                         * Vimeo video links
+                                                         * Shopify-hosted video URLs
+
+                                                            6. Add:
+
+                                                               * Slide title (optional)
+                                                               * Slide description (optional)
+                                                               * CTA button text (optional)
+                                                               * CTA button URL (optional)
+
+                                                                  7. Click Add Slide
+                                                                  8. Click Save
+Your video banner will now appear inside the cart drawer.
+How to Upload Videos to Shopify Files
+If you want to use your own hosted video:
+Steps
+                                                                  1. Go to Shopify Admin → Content → Files
+                                                                  2. Click Upload Files
+                                                                  3. Upload your video
+                                                                  4. Copy the generated file URL
+                                                                  5. Paste the URL into the Media URL field inside Upsellity
+Create a Video Carousel
+You can add multiple video or image slides to create a rotating promotional carousel.
+Simply click Add Slide again and repeat the process.
+The carousel supports:
+                                                                  * Multiple videos
+                                                                  * Image + video combinations
+                                                                  * Auto-rotation
+                                                                  * Navigation arrows
+                                                                  * Dot indicators
+Recommended Video Settings
+For best performance:
+                                                                  * Use short videos (5–15 seconds)
+                                                                  * Use MP4  format when possible
+                                                                  * Keep file sizes optimized
+                                                                  * Use 16:9 aspect ratio
+                                                                  * Avoid extremely large video files
+This helps the cart load faster and creates a smoother shopping experience.
+Best Use Cases
+Use cart videos to:
+                                                                  * Showcase product demos
+                                                                  * Announce upcoming launches
+                                                                  * Promote flash sales
+                                                                  * Highlight bundles or offers
+                                                                  * Build brand awareness
+                                                                  * Explain product benefits quickly
+________________
+
+
+How Can I Set Up a Dynamic Text Banner on My Cart?
+You can create dynamic promotional text banners inside your cart using the Free Shipping Message feature in Upsellity.
+Although the feature is commonly used for free shipping messages, it can also be customized to display:
+                                                                  * Free gift offers
+                                                                  * Cart value promotions
+                                                                  * Seasonal announcements
+                                                                  * Limited-time offers
+                                                                  * Reward unlock messages
+                                                                  * Important checkout notices
+The message updates automatically based on the customer’s cart value, creating a more interactive and personalized cart experience.
+How to Configure a Dynamic Text Banner
+Steps
+                                                                  1. Go to Upsellity → Cart Drawer
+                                                                  2. Open Free Shipping Message
+                                                                  3. Configure the following settings:
+Free Shipping Threshold
+Set the target cart value required to unlock the offer.
+Example: ₹2500
+Before Threshold Message
+This message appears before the customer reaches the target.
+You can use:
+                                                                  * {threshold} → Displays target amount
+Example:
+Surprise Gift on Orders Above {threshold}
+Displayed as:
+Surprise Gift on Orders Above ₹2500
+After Threshold Message
+This message appears while the customer is approaching the target.
+You can use:
+                                                                  * {remaining} → Displays remaining amount needed
+Example: {remaining} away from free gift
+Displayed as: ₹320 away from free gift
+Achieved Message
+This message appears once the target is reached.
+Example: Free Gift Achieved
+Customize Appearance (Optional)
+You can also customize:
+                                                                  * Background color
+                                                                  * Text color
+                                                                  * Border color
+                                                                  * Icon or emoji
+This helps match the banner with your store branding or promotional campaign.
+Dynamic Variables You Can Use
+Variable
+	What It Shows
+	{threshold}
+	Target cart amount
+	{remaining}
+	Remaining amount needed
+	These values update automatically based on the customer’s cart.
+Best Use Cases
+Use Dynamic Text Banners to:
+                                                                  * Promote free gifts
+                                                                  * Announce shipping rewards
+                                                                  * Push cart-value offers
+                                                                  * Highlight limited-time promotions
+                                                                  * Encourage higher spending
+                                                                  * Reduce cart abandonment
+________________
+
+
+How to Add Multiple Gift Levels in the Cart
+Upsellity allows you to create multiple free gift offers for different cart values inside the cart drawer.
+This means customers can unlock different gifts depending on how much they spend.
+For example:
+                                                                  * Spend ₹999 → Unlock Gift A
+                                                                  * Spend ₹2500 → Unlock Premium Gift
+                                                                  * Spend ₹5000 → Unlock VIP Gift Bundle
+This helps encourage customers to increase their cart value in order to unlock better rewards.
+Why Use Multiple Gift Levels?
+Different cart values do not always deserve the same reward.
+By creating tiered gift offers, you can:
+                                                                  * Encourage higher spending
+                                                                  * Create reward progression
+                                                                  * Promote premium products
+                                                                  * Improve customer engagement
+                                                                  * Increase Average Order Value (AOV)
+Customers are naturally motivated to spend more when they can unlock better gifts at higher milestones.
+How to Configure Multiple Gift Levels
+Steps
+                                                                  1. Go to Upsellity → Cart Drawer → Free Gifts
+                                                                  2. Click Add Free Gift
+                                                                  3. Configure your first gift offer
+Set:
+                                                                  * Gift offer name
+                                                                  * Trigger type
+                                                                  * Minimum cart value or condition
+                                                                  * Gift products
+                                                                  4. Click Add
+                                                                  5. Click Save
+Add Additional Gift Levels
+To create another gift tier:
+                                                                  1. Click Add Free Gift again
+                                                                  2. Configure a different threshold amount
+                                                                  3. Select a different gift or reward
+                                                                  4. Save the configuration
+You can repeat this process to create multiple gift levels for different cart values.
+Example Gift Structure
+Cart Value
+	Reward
+	₹999+
+	Free Sample Product
+	₹2500+
+	Premium Gift
+	₹5000+
+	Exclusive Gift Bundle
+	This creates a progressive reward experience inside the cart.
+Trigger Types Available
+You can create gift levels using different conditions such as:
+                                                                  * Minimum Spend
+                                                                  * Minimum Quantity
+                                                                  * Specific Products
+                                                                  * Specific Collections
+This gives flexibility to create personalized gift campaigns.
+Gift Selection Behavior
+Single Gift Product
+If only one gift product is configured:
+                                                                  * The gift is automatically added to the cart once the condition is met.
+Multiple Gift Products
+If multiple gift products are configured:
+                                                                  * Customers can choose which gift they want directly from the cart drawer.
+Best Use Cases
+Use multiple gift levels to:
+                                                                  * Reward bigger purchases
+                                                                  * Create tiered promotions
+                                                                  * Run festive campaigns
+                                                                  * Promote premium gifts
+                                                                  * Increase cart value progressively
+                                                                  * Improve conversion rates
+________________
+
+
+How Can I Show AI-Based Product Recommendations Inside My Cart?
+Upsellity allows you to display AI-based product recommendations directly inside the cart drawer to encourage additional purchases and increase Average Order Value (AOV).
+These recommendations are automatically generated based on the products customers add to their cart, helping shoppers discover related or complementary items without manually configuring every product.
+Types of AI Recommendations Available
+Upsellity supports two AI-powered recommendation modes:
+Related Products
+Shows products that are similar or related to the item added in the cart.
+Example:
+                                                                  * Running Shoes → Sports Shoes → Shoe Variants
+Complementary Products
+Shows products that naturally pair well with the cart item.
+Example:
+                                                                  * Phone → Charger → Case
+                                                                  * Shampoo → Conditioner
+How to Configure AI-Based Recommendations
+Steps
+                                                                  1. Go to Upsellity → Cart Drawer → Product Recommendations
+                                                                  2. Open the Product Recommendations configuration
+                                                                  3. In the Recommendation Type dropdown, select:
+                                                                  * Related Products OR
+                                                                  * Complementary Products
+                                                                  4. Configure additional settings such as:
+                                                                  * Section title
+                                                                  * Maximum products to show
+                                                                  * Layout style
+                                                                  * Variant selector (optional)
+                                                                  5. Click Save
+Upsellity will now automatically display AI-generated recommendations inside your cart drawer based on customer cart activity.
+Optional Customizations
+You can also customize:
+                                                                  * Recommendation section heading
+                                                                  * Number of products displayed
+                                                                  * Product layout style
+                                                                  * Variant selector visibility
+This helps match the recommendation widget with your store design and shopping experience.
+Manual vs AI Recommendations
+Manual Selection
+You manually choose which products to recommend.
+Related Products (AI)
+Upsellity automatically suggests similar products.
+Complementary Products (AI)
+Upsellity automatically suggests products commonly paired together.
+Best Use Cases
+Use AI-based recommendations to:
+                                                                  * Increase cart value naturally
+                                                                  * Cross-sell accessories and add-ons
+                                                                  * Improve product discovery
+                                                                  * Surface relevant products automatically
+                                                                  * Reduce manual recommendation setup
+                                                                  * Encourage impulse purchases
+________________
+
+
+What If I Only Want to Use Milestone and Gifting Features Without Using the Upsellity Cart Drawer?
+You can still use Upsellity’s Milestone and Gifting features even if you do not want to fully replace your existing cart with the Upsellity Cart Drawer.
+Upsellity provides these features in two different ways:
+                                                                  * As part of the Upsellity Cart Drawer
+                                                                  * As standalone Shopify Theme Blocks
+This gives merchants the flexibility to use only the features they need while keeping their preferred cart experience.
+Option 1: Use Milestone & Gifting as Shopify Theme Blocks
+If your store uses a Shopify Online Store 2.0 theme that supports app blocks inside the cart, you can directly place Milestone and Gifting blocks into your existing cart.
+This is useful for stores that want to promote rewards and gifting without changing the cart experience.
+How to Add Milestone or Gifting Blocks
+Steps
+                                                                  1. Go to:
+Upsellity → Milestone Block
+ or
+Upsellity → Gifting Block
+                                                                  2. Configure the feature as needed
+                                                                  3. Click: Save
+Now add the block inside your Shopify theme:
+                                                                     1. Go to: Shopify Admin → Online Store → Themes → Customize
+                                                                     2. Open the page where you want the block
+                                                                     3. Click: Add Block
+                                                                     4. Select:
+                                                                     * Upsellity → Milestone Block
+                                                                     * Upsellity → Gifting Block
+                                                                     5. Save changes
+Your selected feature will now appear on that page.
+Important Note About Theme Support
+Adding blocks directly inside the cart depends on whether your Shopify theme supports app blocks in the cart area.
+                                                                     * Some Shopify 2.0 themes fully support this
+                                                                     * Some themes only support blocks on pages like PDP or Homepage
+                                                                     * Older themes may have limitations
+If your theme does not support cart app blocks, you can still use these features using the options below.
+Option 2: Place Milestone & Gifting on Other Pages
+Even if your theme does not support app blocks inside the cart, you can still place Milestone and Gifting blocks on other areas of your storefront, such as:
+                                                                     * Product Pages (PDP)
+                                                                     * Home Page
+                                                                     * Collection Pages
+                                                                     * Cart Page
+                                                                     * Any supported Shopify section
+This still allows customers to see rewards, gifting offers, and incentives during their shopping journey.
+Option 3: Use Only Milestone & Gifting Inside Upsellity Cart Drawer
+If you want these features directly inside the cart experience, you can simply enable the Upsellity Cart Drawer and use only the Milestone and Gifting features while keeping all other features disabled.
+This creates a lightweight reward-focused cart experience without enabling additional upsell modules.
+How to Use Only Milestone & Gifting in Cart Drawer
+Steps
+                                                                     1. Go to: Upsellity → Cart Drawer
+                                                                     2. Enable and configure:
+                                                                     * Cart Milestones
+                                                                     * Free Gifts
+                                                                     3. Keep all other features disabled
+                                                                     4. Save changes
+That’s it.
+Your cart will now only display the reward and gifting experience without additional upsell components.
+________________
+
+
+How Do Upsell and Cross-Sell Nudges Help Increase Average Order Value (AOV)?
+Upsell and Cross-sell Nudges help increase Average Order Value (AOV) by showing customers relevant purchase suggestions at the moment they are most likely to buy.
+These nudges appear when customers:
+                                                                     * Click Add to Cart (ATC)
+                                                                     * Proceed to Checkout
+These are considered high-intent buying moments, which makes them one of the best opportunities to increase cart value without disrupting the shopping experience.
+How Upsell Nudges Increase AOV
+Upsell nudges encourage customers to upgrade to a better, premium, or higher-value version of the product they are already interested in.
+This works especially well for:
+                                                                     * Premium variants
+                                                                     * Larger packs
+                                                                     * Better models
+                                                                     * Higher-margin products
+Example
+A customer is purchasing:
+                                                                     * Mobile Phone → 6GB RAM / 128GB Storage
+When they click Add to Cart or Checkout, you can show a nudge offering:
+                                                                     * 8GB RAM / 256GB Storage version
+                                                                     * With an additional discount or better value
+Since the customer already intends to purchase the product, many shoppers choose the upgraded option, increasing the final order value.
+How Cross-Sell Nudges Increase AOV
+Cross-sell nudges recommend complementary or related products that go well with the item being purchased.
+This helps customers complete their purchase while increasing basket size naturally.
+Example
+A customer adds a mobile phone to cart.
+You can show complementary products such as:
+                                                                     * Tempered glass
+                                                                     * Phone cover
+                                                                     * Charger
+                                                                     * Earbuds
+You can also bundle these with a discount to encourage customers to add them together.
+Why These Nudges Work Well
+Upsell and Cross-sell nudges are effective because they:
+                                                                     * Appear at high buying-intent moments
+                                                                     * Show relevant suggestions
+                                                                     * Reduce product discovery friction
+                                                                     * Encourage impulse purchases
+                                                                     * Improve shopping convenience
+                                                                     * Create better bundle value for customers
+Instead of forcing additional products, the nudges present helpful recommendations that feel natural within the shopping journey.
+Best Use Cases
+Use Upsell Nudges For:
+                                                                     * Premium product upgrades
+                                                                     * Larger quantity packs
+                                                                     * Better product variants
+                                                                     * High-margin alternatives
+Use Cross-Sell Nudges For:
+                                                                     * Accessories
+                                                                     * Add-ons
+                                                                     * Frequently paired products
+                                                                     * Protection or service products
+                                                                     * Consumables and refills
+Pro Tip
+For best results:
+                                                                     * Use Upsell to improve product value
+                                                                     * Use Cross-sell to increase cart size
+Combining both strategies together can significantly improve conversion rates and Average Order Value (AOV).
+________________
+
+
+What If I’m Not Sure Which Products to Show in Frequently Bought Together (FBT)?
+If you are not sure which products should be bundled together, Upsellity provides an AI-powered recommendation mode that automatically creates Frequently Bought Together (FBT) bundles for you.
+Instead of manually selecting products, Upsellity AI analyzes product relationships and recommends items that are commonly relevant or complementary to the main product.
+This makes it easier to:
+                                                                     * Launch FBT quickly
+                                                                     * Reduce manual setup
+                                                                     * Automatically generate bundle suggestions
+                                                                     * Improve product discovery
+                                                                     * Increase Average Order Value (AOV)
+How AI-Based FBT Works
+When AI Recommendation Mode is enabled:
+                                                                     * Upsellity automatically suggests bundle products
+                                                                     * Customers see relevant add-on items together
+                                                                     * Bundle discounts are applied based on your settings
+                                                                     * No manual product mapping is required
+You only need to:
+                                                                     * Enable AI recommendations
+                                                                     * Set your preferred discount
+                                                                     * Save the configuration
+Upsellity handles the rest automatically.
+How to Enable AI-Based FBT
+Steps
+                                                                     1. Go to:
+Upsellity → Frequently Bought Together (FBT)
+                                                                     2. Open the Product Selection section
+                                                                     3. In Recommendation Type, select:
+AI Only
+                                                                     4. Choose:
+                                                                        * Recommendation algorithm (optional)
+                                                                        * Discount type
+                                                                        * Discount percentage/value
+                                                                        5. Click Save
+Upsellity will now automatically generate Frequently Bought Together bundles using AI.
+Available Recommendation Modes
+Manual Only
+You manually select all bundle products.
+AI Only
+Upsellity automatically creates bundles using AI recommendations.
+Hybrid (Manual + AI)
+Combines your manual selections with AI-generated recommendations.
+Best Use Cases for AI FBT
+Use AI-based FBT when:
+                                                                        * You have a large product catalog
+                                                                        * You don’t want to manually create bundles
+                                                                        * Your products frequently change
+                                                                        * You want automated recommendations
+                                                                        * You want to quickly launch bundle offers
+Pro Tip
+If you already know some high-performing bundles, use: Hybrid (Manual + AI)
+This allows you to:
+                                                                        * Keep your best manual bundles
+                                                                        * Let AI expand recommendations automatically
+It provides more flexibility while still benefiting from automated suggestions.
+________________
+
+
+What Happens If I Change My Shopify Theme? Will It Affect My Upsellity Configuration?
+No. Changing your Shopify theme does not delete or reset your Upsellity configurations.
+Your configured features, offers, rules, milestones, gifts, nudges, and cart settings remain safely stored inside the Upsellity app.
+However, after changing themes, you may need to:
+                                                                        * Re-enable the Upsellity App Embed (Bridge)
+                                                                        * Re-add Upsellity blocks inside the new theme
+This is because Shopify themes manage app integrations separately for each theme.
+Re-Enable Upsellity Cart Drawer After Theme Change
+If you use the Upsellity Cart Drawer, you will need to enable the Upsellity bridge again on the new theme.
+Steps
+                                                                        1. Go to: Shopify Admin → Online Store → Themes
+                                                                        2. Click Customize on your new theme
+                                                                        3. Open App Embeds (top-left section)
+                                                                        4. Enable the Upsellity App Embed / Bridge
+                                                                        5. Click Save
+This reconnects the Upsellity Cart Drawer to your new theme.
+Re-Add Upsellity Blocks on the New Theme
+If you use Upsellity Blocks such as:
+                                                                        * Promotional Banner
+                                                                        * FBT
+                                                                        * Milestone
+                                                                        * Gifting
+                                                                        * Nudges
+You may need to manually place them again inside the new theme layout.
+Steps
+                                                                        1. Go to: Shopify Admin → Online Store → Themes → Customize
+                                                                        2. Open the page where you want the block
+                                                                        3. Click the + Add Block button
+                                                                        4. Go to the Apps section
+                                                                        5. Select the Upsellity block you want to add
+                                                                        6. Click Save
+Recommended Placement for Blocks
+Promotional Banner
+Best placed:
+                                                                        * Top of homepage
+                                                                        * Bottom of homepage
+                                                                        * Collection pages
+                                                                        * Announcement areas
+Frequently Bought Together (FBT)
+Best placed:
+                                                                        * Product page
+                                                                        * Near Add-to-Cart button
+                                                                        * Below product details
+Nudges (Upsell / Cross-sell)
+Best triggered:
+                                                                        * On Add-to-Cart (ATC)
+Milestones & Gifting
+Best placed:
+                                                                        * Cart page
+                                                                        * Cart drawer
+                                                                        * Product pages
+Important Note
+Some Shopify themes support app blocks differently. If a block does not appear correctly after switching themes, try:
+                                                                        * Re-adding the block
+                                                                        * Saving the theme again
+                                                                        * Re-enabling the app embed
+Pro Tip
+Before publishing a new theme, preview it first and verify:
+                                                                        * Cart Drawer is enabled
+                                                                        * Blocks are correctly placed
+                                                                        * Upsell offers appear properly
+This helps ensure a smooth transition without affecting your customer experience.
+
+
+
+
+
+
+
+
+How Upsellity Grows Your Business
+How Upsellity Grows Your Business
+How Can Upsellity Help Increase My Store’s Revenue?
+Upsellity helps increase store revenue by encouraging customers to add more items to their cart before completing checkout.
+The app introduces smart upsell and cross-sell opportunities throughout the shopping journey using features such as:
+                                                                        * Upsell nudges
+                                                                        * Cross-sell recommendations
+                                                                        * Bundle offers
+                                                                        * Milestone rewards
+                                                                        * Free gifts
+                                                                        * Cart-based promotions
+
+These features present relevant offers and product suggestions at key moments when customers are most likely to purchase more.
+For example:
+                                                                           * When a customer adds an item to cart
+                                                                           * When they are close to unlocking free shipping
+                                                                           * When they qualify for a free gift or milestone reward
+
+By reducing friction and highlighting valuable offers, Upsellity helps merchants guide shoppers toward higher-value purchases while improving the overall shopping experience.
+________________
+
+
+What Features in Upsellity Help Increase Average Order Value (AOV)?
+Upsellity includes several built-in features designed specifically to increase Average Order Value (AOV) by encouraging customers to purchase additional products or unlock rewards.
+Some of the most commonly used features include:
+                                                                              * Frequently Bought Together (FBT) bundles
+ Recommend products commonly purchased together to increase bundle purchases.
+
+                                                                              * Upsell and Cross-sell nudges
+ Suggest upgrades or complementary items during the shopping journey.
+
+                                                                              * Cart milestone rewards
+ Encourage customers to spend more to unlock discounts, gifts, or free shipping.
+
+                                                                              * Free gift offers
+ Reward customers when they reach specific cart conditions.
+
+                                                                              * Free shipping progress bar
+ Show customers how close they are to unlocking free shipping.
+
+                                                                              * Product recommendations
+ Display relevant products inside the cart.
+
+                                                                              * Promotional banners and offers
+ Highlight limited-time promotions directly in the cart.
+
+By combining these features, merchants can create incentives that naturally encourage larger purchases, increasing the value of each order.
+________________
+
+
+How Should I Choose the Right Upsell Strategy?
+The right upsell strategy depends on:
+                                                                                 * What you want to offer customers
+                                                                                 * When you want to show the offer
+                                                                                 * Where it fits within the shopping journey
+Different strategies work best for different goals.
+Upsell
+Use upsells when you want customers to upgrade to a higher-value or premium version of the product they selected.
+Example:
+Basic product → Premium version
+Cross-sell
+Use cross-sell offers to recommend complementary products or accessories that go well with the selected item.
+Example:
+Phone → Case or charger
+Bundles / Frequently Bought Together
+Bundles allow you to sell multiple related products together at a better value, encouraging customers to buy more items in a single purchase.
+Example:
+Shirt + Pants + Belt
+Milestones & Rewards
+Milestones encourage customers to increase their cart value by unlocking rewards such as:
+                                                                                 * Discounts
+
+                                                                                 * Free gifts
+
+                                                                                 * Free shipping
+
+This creates a gamified shopping experience that motivates customers to add more items.
+Choosing the right combination of these strategies helps merchants increase Average Order Value (AOV) while maintaining a smooth and helpful shopping experience for customers.
+
+
+
+
+
+
+
+
+Versions and Roll-Out Features
+Versions and Roll-Out
+What Are Versions & Rollout Features in Upsellity AI?
+Upsellity AI includes powerful Versioning and Rollout features that allow merchants to create multiple shopping experiences and show them to different groups of customers.
+These features help you personalize offers, test strategies, and optimize conversions without affecting all visitors at once.
+What Are Versions?
+Versions allow you to create multiple variations of Upsellity features with different:
+                                                                                    * Designs
+                                                                                    * Layouts
+                                                                                    * Discounts
+                                                                                    * Offers
+                                                                                    * Product recommendations
+                                                                                    * Cart experiences
+You can create separate versions for features such as:
+                                                                                    * Cart Drawer
+                                                                                    * Frequently Bought Together (FBT)
+                                                                                    * Upsell Nudges
+                                                                                    * Cross-sell Offers
+                                                                                    * Promotional Banners
+                                                                                    * Milestones
+                                                                                    * Gifting
+Example Use Cases
+You can create:
+                                                                                    * One cart version for new visitors
+                                                                                    * Another cart version for returning customers
+                                                                                    * A festive offer version
+                                                                                    * A premium upsell version
+                                                                                    * Different discount combinations for testing
+This helps you deliver the right experience to the right audience.
+How Do Customers See Different Versions?
+This is where the Rollout feature comes in.
+Rollout controls which customers see which version.
+Upsellity currently supports 2 rollout methods:
+1️⃣ Percentage-Based Rollout (A/B Testing)
+Percentage rollout allows you to show a version to a selected percentage of your store visitors.
+For example:
+                                                                                    * Version A → 50%
+                                                                                    * Version B → 50%
+If 100 visitors come to your store:
+                                                                                    * 50 may see Version A
+                                                                                    * 50 may see Version B
+This is useful for:
+                                                                                    * A/B testing
+                                                                                    * Testing discounts
+                                                                                    * Comparing layouts
+                                                                                    * Measuring conversion performance
+                                                                                    * Testing upsell strategies safely
+Upsellity uses deterministic hashing technology to ensure visitors consistently see the same assigned version.
+2️⃣ Customer Segment Targeting
+Segment targeting allows you to show specific versions to specific customer groups using Shopify Customer Segments.
+For example:
+                                                                                    * VIP customers
+                                                                                    * Returning customers
+                                                                                    * Customers from Delhi
+                                                                                    * High-spending customers
+                                                                                    * Email subscribers
+                                                                                    * Abandoned checkout users
+You can create customer segments inside Shopify and then assign Upsellity versions specifically to those audiences.
+This helps merchants create more personalized shopping experiences.
+Can I Combine Versions & Rollouts?
+Yes.
+You can combine multiple versions with different rollout strategies to create advanced targeting setups.
+Examples:
+                                                                                    * Show one cart to VIP customers
+                                                                                    * Show another cart to new users
+                                                                                    * Run a 20% rollout test for a new milestone offer
+                                                                                    * Test different FBT discounts on different audiences
+This gives you full flexibility to experiment and optimize your store performance.
+Why Use Versions & Rollout?
+Versions and Rollout help merchants:
+                                                                                    * Increase conversions
+                                                                                    * Improve Average Order Value (AOV)
+                                                                                    * Personalize customer experiences
+                                                                                    * Safely test new offers
+                                                                                    * Compare upsell strategies
+                                                                                    * Run A/B tests
+                                                                                    * Launch seasonal campaigns gradually
+                                                                                    * Reduce risk while testing changes
+Instead of showing the same experience to every customer, Upsellity allows you to intelligently customize the shopping journey for different audiences.
+
+
+________________
+
+
+
+
+Can I Show Different Carts to Different Customer Segments?
+Yes. Upsellity allows you to create multiple cart versions and show them to different groups of customers using rollout targeting.
+This makes it possible to test different cart layouts, promotional offers, and upsell strategies without affecting all visitors at the same time. By controlling which customers see each version, merchants can safely experiment and identify which cart experience performs best.
+Create Multiple Cart Versions
+You can create different versions of your cart with unique layouts, features, or promotional offers. Each version can contain different configurations such as milestone rewards, free gifts, product recommendations, or promotional banners.
+Steps
+                                                                                    1. Go to Upsellity → Cart Drawer
+                                                                                    2. Click Version
+                                                                                    3. Click Create New Version
+                                                                                    4. Enter the following details:
+                                                                                    * Name
+                                                                                    * Description
+                                                                                    * Unique ID
+                                                                                    5. Click Save
+Your new cart version will now be created and can be configured with different features and offers.
+Show Different Carts to Different Users (Rollout)
+Once you create multiple versions, you can decide which customers see each version using the rollout settings.
+Steps
+                                                                                    1. Go to Upsellity → Cart Drawer
+                                                                                    2. Click Configure Rollout
+                                                                                    3. For each version, choose a targeting mode:
+                                                                                    * Percentage-based rollout
+                                                                                    * Customer segment targeting
+                                                                                    4. Set the rollout percentage or choose the customer segment
+                                                                                    5. Click Save Changes
+Upsellity will automatically display the selected cart version to the defined audience.
+Rollout Targeting Options
+Percentage-Based Rollout
+Show a cart version to a specific percentage of visitors.
+Example:
+                                                                                    * 70% of visitors see Version A
+                                                                                    * 30% of visitors see Version B
+
+This is useful when running A/B tests to compare different cart strategies.
+Customer Segment Targeting
+Show a cart version only to specific Shopify customer segments.
+Example segments may include:
+                                                                                       * VIP customers
+                                                                                       * Returning customers
+                                                                                       * High-value buyers
+                                                                                       * New visitors
+
+This allows merchants to create personalized cart experiences tailored to different audiences.
+Why Use Cart Versions & Rollout?
+Using cart versions and rollout targeting helps merchants:
+                                                                                          * Run A/B tests on cart layouts
+                                                                                          * Test different upsell and cross-sell strategies
+                                                                                          * Try new promotions without affecting all visitors
+                                                                                          * Launch seasonal or campaign-specific cart experiences
+                                                                                          * Personalize offers for specific customer segments
+
+All of this can be done without disrupting the experience for your entire customer base, allowing you to optimize your cart and maximize conversions safely.
+________________
+
+
+How Does A/B Testing Work in Upsellity?
+Upsellity includes built-in versioning and rollout tools that allow merchants to run A/B tests on their cart experience and upsell strategies.
+Instead of showing the same cart setup to all visitors, you can create multiple cart versions and test them with different audiences.
+For example, you can test:
+                                                                                             * Different milestone rewards
+                                                                                             * Different free gift thresholds
+                                                                                             * Different cart layouts
+                                                                                             * Different product recommendations
+
+Once the versions are created, rollout settings allow you to control which users see each version.
+You can show versions:
+                                                                                                * To a percentage of visitors
+                                                                                                * To specific customer segments
+
+This allows merchants to compare results and identify which setup leads to:
+                                                                                                   * Higher conversion rates
+                                                                                                   * Increased average order value
+                                                                                                   * Better customer engagement
+
+
+________________
+
+
+What is Controlled Rollout and Why Should I Use It?
+Controlled rollout allows you to gradually release new cart features, offers, or layouts to a percentage of your store visitors.
+Instead of launching changes to your entire audience at once, you can start by exposing them to a smaller portion of traffic.
+For example:
+                                                                                                   * Show a new promotion to 10% of visitors first
+                                                                                                   * Evaluate performance
+                                                                                                   * Gradually increase exposure if results are positive
+This approach allows merchants to:
+                                                                                                   * Safely test new ideas
+                                                                                                   * Reduce risk when launching promotions
+                                                                                                   * Monitor performance before full rollout
+                                                                                                   * Maintain a stable shopping experience
+
+Controlled rollout is especially useful when testing new upsell strategies or seasonal promotions.
+________________
+
+
+How Do I Show Different Offers to Customers From Delhi or Any Specific Location?
+Upsellity allows you to show different carts, offers, upsells, bundles, milestones, or promotions to specific customer groups using Upsellity Versions and Roll-Out Feature.
+This means you can create personalized experiences for customers based on:
+                                                                                                      * Location
+                                                                                                      * Purchase behavior
+                                                                                                      * Returning customers
+                                                                                                      * VIP users
+                                                                                                      * Abandoned checkouts
+                                                                                                      * Email subscribers
+                                                                                                      * Or any custom Shopify segment
+For example, you can:
+                                                                                                      * Show a Delhi-specific festive offer
+                                                                                                      * Run region-based discounts
+                                                                                                      * Create location-specific bundles
+                                                                                                      * Launch targeted upsells for different customer groups
+How It Works
+Upsellity uses Shopify Customer Segments for targeting.
+If you can create a customer segment in Shopify, you can target that segment inside Upsellity.
+Example Use Case
+You want:
+                                                                                                      * Customers from Delhi → see a special festive cart
+                                                                                                      * Other customers → continue seeing the default cart
+This can be done using Cart Versions + Rollout Targeting.
+Step 1: Create a Customer Segment in Shopify
+Steps
+                                                                                                      1. Go to Shopify Admin → Customers
+                                                                                                      2. Click Segments
+                                                                                                      3. Create a new segment for the audience you want to target
+                                                                                                      4. Example:
+                                                                                                      * Segment Name: People From Delhi
+                                                                                                      5. Save the segment
+You can create segments using:
+                                                                                                      * City
+                                                                                                      * State
+                                                                                                      * Country
+                                                                                                      * Purchase history
+                                                                                                      * Order count
+                                                                                                      * Customer tags
+                                                                                                      * Email subscribers
+                                                                                                      * And more
+Step 2: Create a New Version in Upsellity
+Now create the version that will contain the targeted offer.
+Steps
+                                                                                                      1. Go to Upsellity → Cart Drawer
+                                                                                                      2. Click Version
+                                                                                                      3. Click Create New Version
+                                                                                                      4. Set:
+                                                                                                      * Version Key
+                                                                                                      * Version Name
+                                                                                                      * Description (optional)
+                                                                                                      5. Configure the features/offers you want inside this version
+You can customize:
+                                                                                                      * Promotional banners
+                                                                                                      * Milestones
+                                                                                                      * Free gifts
+                                                                                                      * FBT offers
+                                                                                                      * Upsell nudges
+                                                                                                      * Cross-sells
+                                                                                                      * Carts and more
+Step 3: Target the Segment Using Rollout
+Steps
+                                                                                                      1. Open Configure Rollout
+                                                                                                      2. Select the version you created
+                                                                                                      3. Choose:
+Customer Segment Targeting
+                                                                                                      4. In the segment dropdown, select:
+People From Delhi
+                                                                                                      5. Click Save Changes
+Customers inside that segment will now start seeing the targeted experience automatically.
+What Can Be Targeted?
+You can target different versions of:
+                                                                                                         * Cart Drawer
+                                                                                                         * FBT Offers
+                                                                                                         * Upsell Nudges
+                                                                                                         * Cross-sells
+                                                                                                         * Milestones
+                                                                                                         * Promotional Banners
+                                                                                                         * Free Gifts
+                                                                                                         * And other Upsellity features
+Best Use Cases
+Use segment targeting to:
+                                                                                                         * Show city-specific offers
+                                                                                                         * Run regional promotions
+                                                                                                         * Personalize festive campaigns
+                                                                                                         * Create VIP-only deals
+                                                                                                         * Reward repeat customers
+                                                                                                         * Target abandoned checkout users
+                                                                                                         * Launch limited audience tests
+Pro Tip
+Combine Customer Segments with Percentage Rollout to run advanced A/B tests for specific customer groups without affecting all visitors.
+________________
+
+
+
+
+
+
+General Merchant Queries
+Merchant Queries
+
+
+                                                                                                         1. ⁠What’s your median uplift across clients, not best case(20-40%)?
+                                                                                                         1. ~25% growth in AOV.
+                                                                                                         2. How exactly does Upsellity ensure AOV improvement? What’s the mechanism, not the features?
+                                                                                                         1. Upsellity blocks intervene right when the user lands on the product display page, the exact moment they are making a binary decision: Should I buy or not?
+                                                                                                         2. At this critical stage, Upsellity steps in to influence that decision by presenting tailored discounts, curated combos and bundled upsell offers. These are designed to highlight higher-value products and make the purchase feel more compelling, ultimately nudging the user toward buying—and buying more.
+                                                                                                         3. ⁠What’s the impact on conversion rate? I don’t want higher AOV if my checkout drop-offs increase.
+                                                                                                         1. The Upsellity cart drawer along with its interactive nudges and bundles, is designed to actively engage users through a highly personalized and gamified experience. This makes the recommendations feel relevant and engaging rather than intrusive.
+                                                                                                         2. Because these interactions are tailored to the user and seamlessly integrated into the shopping flow, they tend to convert faster than standard, static experiences. As a result, merchants can typically expect a 10–15% uplift in conversion rates.
+                                                                                                         4. ⁠How much of that lift is truly incremental vs just pulling forward purchases?
+                                                                                                         1. 10-15% lift
+                                                                                                         5. ⁠If competitors already offer bundles, cart upsells, and recommendations, what’s meaningfully better in Upsellity?
+                                                                                                         1. Yes—while many competitors offer upsells and bundles, most of them are fundamentally static. They operate on a “one rule fits all” approach, where the same logic is applied across all users, regardless of context or intent.
+                                                                                                         2. Some tools go a step further by offering A/B testing, segment-based targeting, or custom rollouts—but these capabilities are usually fragmented. Very few platforms bring all three together into a single, unified system.
+                                                                                                         3. Upsellity, on the other hand, combines dynamic personalization, experimentation, and targeted rollouts in one place allowing merchants to continuously optimize what each user sees, instead of relying on fixed rules.
+                                                                                                         4. On top of that, this comes at roughly one-fourth of the typical monthly cost, making it significantly more efficient from a ROI standpoint.
+                                                                                                         5. Finally, the advanced, sleek, and clean UI enhances the overall shopping experience. It makes interactions feel premium and intuitive, which builds trust and naturally contributes to higher conversion rates.
+                                                                                                         6. ⁠How does this go beyond AOV and actually improve ARPU over time?
+                                                                                                         1. With a segment-targeted approach at the PDP level, you can configure discounts, bundles, and offers at an individual user level rather than applying a one-size-fits-all rule.
+                                                                                                         2. Over time, as more data is collected and analyzed, these offers can be further optimized at a user cohort level allowing you to fine-tune discounting strategies, improve conversion efficiency, and ultimately increase margins while still driving higher AOV.
+                                                                                                         7. ⁠Which categories does this actually work for? Where has it not worked?
+Any category with a decent breadth of products and multiple subcategories tends to perform well with Upsellity.
+This is because more products = more opportunities for:
+                                                                                                         * Relevant cross-sells
+                                                                                                         * Logical bundles
+                                                                                                         * Meaningful upgrades
+Categories that typically benefit include:
+                                                                                                         * Fashion & apparel (variants, combos, styling)
+                                                                                                         * Beauty & personal care (routines, add-ons)
+                                                                                                         * Electronics & accessories (compatibility-based upsells)
+                                                                                                         * Home & kitchen (bundles, utility add-ons)
+In general, if a catalog allows for natural product relationships or combinations, it’s a strong fit, since that’s what drives higher AOV and better conversion.
+Any category which have go decent number of products and categories 
+                                                                                                         8. ⁠What’s the load time impact on cart/checkout? Any latency hit kills conversion.
+                                                                                                         1. Under the Shopify norms, latency is largely independent of Upsellity and is primarily influenced by the store’s theme and overall frontend implementation.
+                                                                                                         9. ⁠If I already use 2–3 apps for this, why should I replace my stack with you?
+                                                                                                         1. We offer a consolidated solution that brings together the capabilities of multiple cart, upsell and bundling apps into one platform, without any surge pricing or added costs as you scale.
+                                                                                                         2. In fact, merchants typically pay up to 3×-5× more when using separate tools, while Upsellity delivers the same (and more) at nearly one-third of the cost.
+                                                                                                         3. Beyond pricing, the combination of a sleek, intuitive UI, advanced segment-level targeting, and a seamless user experience sets it apart—creating a smoother journey for shoppers and stronger conversion outcomes for merchants.
+                                                                                                         10. ⁠How long to implement, and how soon do I see measurable results?
+                                                                                                         1. Implementation takes less than 5 minutes, with no complex setup required. Once the features go live, results are visible almost immediately allowing you to start optimizing the experience, conversions and revenue growth.
+                                                                                                         11. ⁠What kind of data do you need for personalization to actually work?
+                                                                                                         1. Upsellity works on top of the customer segments available within Shopify. The platform is designed in a way that if a merchant can create a segment inside the Shopify dashboard, we can target it within Upsellity.
+                                                                                                         2. Since Shopify supports virtually unlimited segment combinations, merchants can personalize offers based on a wide range of customer behaviors and attributes—such as purchase history, order value, product affinity, geography, returning vs new users, and much more.
+                                                                                                         3. In short, Upsellity doesn’t restrict segmentation logic, it extends and activates the segmentation capabilities already available within Shopify.
+                                                                                                         12. ⁠Do you have real case studies I can verify & not just claims?
+                                                                                                         1. We’re still a relatively new platform and are actively working with early clients who have deployed the product to build detailed, measurable case studies. That said, the initial response across brands using Upsellity has been consistently positive so far, particularly in terms of:
+                                                                                                         * Improved customer engagement
+                                                                                                         * Higher cart interaction rates
+                                                                                                         * Better conversion flow performance
+                                                                                                         * Increase in AOV and upsell acceptance
+As more brands scale with the platform, we’re also working on publishing more structured and verifiable case studies with performance benchmarks and outcomes.

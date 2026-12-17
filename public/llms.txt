@@ -1,0 +1,60 @@
+# UpsellityAI - The D2C Conversion Operating System
+
+> UpsellityAI (Upsellity OS) is a unified, enterprise-grade Conversion Operating System built for high-growth D2C brands. It replaces fragmented point tools and plugins with 11 connected conversion pillars running at <35ms edge latency.
+
+- Canonical Site: https://www.upsellity.site/
+- Full Markdown Context: https://www.upsellity.site/llms-full.txt
+- NLWeb AI Agent Search Manifest: https://www.upsellity.site/.well-known/nlweb.json
+- NLWeb Natural Language Ask Endpoint: https://www.upsellity.site/ask
+- MCP Endpoint: https://www.upsellity.site/mcp
+- Direct Sales & Deployment Engineering Email: connect@upsellity.com
+- Phone: +91-999-060-6669
+- XML Sitemap Index: https://www.upsellity.site/sitemap.xml
+  - Platform Pages Sitemap: https://www.upsellity.site/sitemap-pages.xml
+  - Conversion Pillars / Products Sitemap: https://www.upsellity.site/sitemap-products.xml
+  - Help Center & Guides Sitemap: https://www.upsellity.site/sitemap-guides.xml
+  - Legal & Compliance Sitemap: https://www.upsellity.site/sitemap-legal.xml
+
+## Core Commercial & Technical Facts
+- Platform Architecture: Unified 11-pillar Conversion Operating System (<35ms server latency), unlimited experience versions, unlimited orders, audience & cohort targeting, A/B testing, and percentage rollouts.
+- Core Outcomes: +35% Average Conversion Lift, 1.2B+ Orders Optimized, LOWEST Price Guaranteed, >50% Pre-Authenticated Shoppers.
+- Commerce & Checkout Model:
+  - Express Checkout & Payment Gateway: Integrated one-click checkout and payment gateway backed by UpsellityAI Lowest Fee Guaranteed payment commissions and zero hidden charges.
+  - Yue Coins: Universal loyalty & cashback network included inside Express Checkout with nil additional commission fee.
+  - Upsellity OS Conversion Suite Plans: Transparent flat $64/month (or $703/year annual plan saving $65/year) subscription with a 10-day free trial and 0% GMV revenue tax. Payment gateway and messaging charges apply separately as applicable.
+- Verified Technology & SaaS Integrations: Meta, WhatsApp, Times Internet, Gupshup, Razorpay, PayU, Shopify, Google Ads, Amazon Web Services, Google RCS, Google Cloud, Jio, Airtel, Vi, ChatGPT, Anthropic.
+
+## 11 Conversion Pillars (Canonical Product Pages)
+1. **Express Checkout** - https://www.upsellity.site/express-checkout
+   Proprietary one-click checkout engine combining intelligent session recognition (>50% pre-authenticated users), pre-filled verified addresses, partial prepayments, configurable COD surcharges, RTO prevention risk controls, and an integrated payment gateway backed by Lowest Fee Guaranteed rates.
+2. **Yue Coins** - https://www.upsellity.site/yue-coins
+   Zero-touch universal loyalty & cashback network for D2C brands offering 10% OFF or ₹150 OFF* prepaid perks across Express Checkout partner storefronts with automated post-return vesting and return-safe lapsing (nil extra commission fee, included in Express Checkout).
+3. **Yue Audiences** - https://www.upsellity.site/yue-audiences
+   Behavioral cohort engine generating 600+ distinct customer segments with anonymous user tracking, cross-session identity resolution, unlimited rule combinations (UTMs, cart value, session depth, order history), AI Prompt List Builder, automated pre-defined lists, and live sync to storefront experiences and Yue Campaigns.
+4. **Yue Campaigns** - https://www.upsellity.site/yue-campaigns
+   Omnichannel marketing and retargeting engine unifying WhatsApp, SMS, RCS, Email, Meta, and Google Ads audience sync, automated journeys, Yue Audiences activation, and message-level conversion attribution.
+5. **Payment Gateway** - https://www.upsellity.site/payment-gateway
+   One-click partner payment gateway integration backed by UpsellityAI's 100% Lowest Price Guaranteed processing rates, zero hidden charges, multi-bank prepaid offers, rapid KYC/onboarding turnaround, and native Express Checkout sync.
+6. **Yue Banners** - https://www.upsellity.site/yue-banners
+   High-converting promotional banners, swipeable image & video carousels, cart drawer promotions, interactive CTA campaigns, and reward alerts personalized dynamically by cohort.
+7. **Yue Cart Drawer** - https://www.upsellity.site/yue-cart-drawer
+   Gamified modular slide-out cart system featuring 12+ configurable blocks: Build Your Own Bundle & Save, Promotional Banner, Cart Milestones, Free Gifts, Savings Display, Selected Items, Free Shipping Progress Bar, Coupon Code Field, Product Recommendations, Free Shipping Message, and Cart Totals.
+8. **Revenue Triggers** - https://www.upsellity.site/revenue-triggers
+   Five behavioral conversion nudge engines: Upgrade Nudges, Add-More Nudges, Recently Viewed Nudges, Checkout Urgency Nudges, and Page-View Triggers governed by session and manual AND/OR rules.
+9. **Spending Rewards** - https://www.upsellity.site/spending-rewards
+   Tiered Milestone Progress Bars, live Gifts & Rewards Bars, and automated Free Gifts & Sampling embeddable across your cart drawer and storefront layouts.
+10. **Product Bundling** - https://www.upsellity.site/product-bundling
+    Algorithmic, manual, and hybrid FBT AI Bundles, Buy X Get Y Bundles, Smart Recommendations, and Related Product Discovery increasing units per order with zero manual inventory duplication.
+11. **Yue Logins** - https://www.upsellity.site/yue-logins
+    Passwordless One-Click OTP Logins, Cross-Store User Persistence, Consolidated Order Hub (tracking, returns, exchanges, cancellations), One-Click Messaging Sync, and Unified Coin & Rewards View.
+
+## Key Platform & Support Pages
+- Contact Us & Engineering Onboarding: https://www.upsellity.site/contact
+- The Upsellity OS Overview: https://www.upsellity.site/features
+- Plans & Transparent Pricing: https://www.upsellity.site/pricing
+- ROI & Revenue Savings Calculator: https://www.upsellity.site/estimator
+- Active D2C Clients & Reviews: https://www.upsellity.site/clients
+- Implementation Guide: https://www.upsellity.site/guide
+- Help Center & Documentation: https://www.upsellity.site/help
+- Frequently Asked Questions: https://www.upsellity.site/faq
+- About UpsellityAI: https://www.upsellity.site/about-us

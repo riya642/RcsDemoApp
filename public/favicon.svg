@@ -1,0 +1,19 @@
+<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- LEFT ARROW (Gold / Orange) -->
+  <path d="M30 42L15 57H22V90H30V42Z" fill="#FFAA1C" />
+  <path d="M22 90L0 115H30V90H22Z" fill="#FF8C00" />
+  <path d="M30 42L45 57H38V90H30V42Z" fill="#FF6E15" />
+  <path d="M38 90L37 115H30V90H38Z" fill="#E05E09" />
+
+  <!-- RIGHT ARROW (Purple / Indigo) -->
+  <path d="M90 42L75 57H82V90H90V42Z" fill="#945BFF" />
+  <path d="M82 90L83 115H90V90H82Z" fill="#582EB9" />
+  <path d="M90 42L105 57H98V90H90V42Z" fill="#6D43CB" />
+  <path d="M98 90L120 115H90V90H98Z" fill="#493892" />
+
+  <!-- CENTRAL TALL ARROW (Red / Coral) -->
+  <path d="M60 5L40 25H48V90H60V5Z" fill="#FF433E" />
+  <path d="M48 90L37 115H60V90H48Z" fill="#D6211E" />
+  <path d="M60 5L80 25H72V90H60V5Z" fill="#E0302D" />
+  <path d="M72 90L83 115H60V90H72Z" fill="#B21411" />
+</svg>

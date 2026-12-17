@@ -1,0 +1,195 @@
+{
+  "entities": {
+    "HelpArticleFeedback": {
+      "title": "HelpArticleFeedback",
+      "description": "Positive and negative helpfulness counters for Help Center articles.",
+      "type": "object",
+      "properties": {
+        "yes": {
+          "type": "integer",
+          "description": "Count of positive helpfulness votes."
+        },
+        "no": {
+          "type": "integer",
+          "description": "Count of negative helpfulness votes."
+        }
+      },
+      "required": ["yes", "no"]
+    },
+    "BugReport": {
+      "title": "BugReport",
+      "description": "Technical bug report submitted by a merchant or visitor.",
+      "type": "object",
+      "properties": {
+        "shopifyUrl": { "type": "string", "maxLength": 300 },
+        "mobileNumber": { "type": "string", "maxLength": 40 },
+        "issueDetails": { "type": "string", "maxLength": 5000 },
+        "videoUrl": { "type": "string", "maxLength": 500 },
+        "appId": { "type": "string", "maxLength": 128 },
+        "taskIds": { "type": "string", "maxLength": 500 },
+        "spreadsheetUrl": { "type": "string", "maxLength": 300 },
+        "spreadsheet_url": { "type": "string", "maxLength": 300 },
+        "sheetUrl": { "type": "string", "maxLength": 300 },
+        "sheet_url": { "type": "string", "maxLength": 300 },
+        "spreadsheetId": { "type": "string", "maxLength": 128 },
+        "spreadsheet_id": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "createdAtIso": { "type": "string", "maxLength": 64 }
+      },
+      "required": ["shopifyUrl", "mobileNumber", "issueDetails", "createdAt"]
+    },
+    "ContactSubmission": {
+      "title": "ContactSubmission",
+      "description": "Sales or onboarding inquiry submitted via the Contact Sales form.",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string", "maxLength": 160 },
+        "Name": { "type": "string", "maxLength": 160 },
+        "Full Name": { "type": "string", "maxLength": 160 },
+        "phone": { "type": "string", "maxLength": 40 },
+        "Phone": { "type": "string", "maxLength": 40 },
+        "Mobile Number": { "type": "string", "maxLength": 40 },
+        "email": { "type": "string", "format": "email", "maxLength": 200 },
+        "Email": { "type": "string", "format": "email", "maxLength": 200 },
+        "Email Address": { "type": "string", "format": "email", "maxLength": 200 },
+        "company": { "type": "string", "maxLength": 200 },
+        "Company": { "type": "string", "maxLength": 200 },
+        "companyName": { "type": "string", "maxLength": 200 },
+        "Company Name": { "type": "string", "maxLength": 200 },
+        "Store Name": { "type": "string", "maxLength": 200 },
+        "recipient": { "type": "string", "maxLength": 200 },
+        "timestamp": { "type": "string", "maxLength": 64 },
+        "Timestamp": { "type": "string", "maxLength": 64 },
+        "type": { "type": "string", "maxLength": 40 },
+        "spreadsheetUrl": { "type": "string", "maxLength": 300 },
+        "spreadsheet_url": { "type": "string", "maxLength": 300 },
+        "sheetUrl": { "type": "string", "maxLength": 300 },
+        "sheet_url": { "type": "string", "maxLength": 300 },
+        "spreadsheetId": { "type": "string", "maxLength": 128 },
+        "spreadsheet_id": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "createdAtIso": { "type": "string", "maxLength": 64 }
+      },
+      "required": ["name", "phone", "email", "companyName", "createdAt"]
+    },
+    "SeoGlobalSettings": {
+      "title": "SeoGlobalSettings",
+      "description": "Global site SEO metadata, canonical domain, verification tags, Organization schema, and ordered Sitelinks navigation configuration.",
+      "type": "object",
+      "properties": {
+        "siteName": { "type": "string", "maxLength": 120 },
+        "canonicalBaseUrl": { "type": "string", "maxLength": 200 },
+        "organizationName": { "type": "string", "maxLength": 120 },
+        "organizationDescription": { "type": "string", "maxLength": 600 },
+        "contactEmail": { "type": "string", "maxLength": 160 },
+        "logoUrl": { "type": "string", "maxLength": 300 },
+        "defaultOgImage": { "type": "string", "maxLength": 300 },
+        "twitterHandle": { "type": "string", "maxLength": 64 },
+        "googleSiteVerification": { "type": "string", "maxLength": 200 },
+        "bingSiteVerification": { "type": "string", "maxLength": 200 },
+        "customLlmsIntro": { "type": "string", "maxLength": 2000 },
+        "sameAs": { "type": "array" },
+        "sitelinks": { "type": "array" },
+        "updatedBy": { "type": "string", "maxLength": 200 },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["siteName", "canonicalBaseUrl", "organizationName", "contactEmail", "defaultOgImage", "updatedBy", "updatedAt"]
+    },
+    "SeoPublishedManifest": {
+      "title": "SeoPublishedManifest",
+      "description": "Consolidated public runtime map of all customized page SEO overrides keyed by pageId for O(1) client and SSR lookup.",
+      "type": "object",
+      "properties": {
+        "pages": { "type": "object" },
+        "pageCount": { "type": "integer" },
+        "updatedBy": { "type": "string", "maxLength": 200 },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["pages", "pageCount", "updatedBy", "updatedAt"]
+    },
+    "SeoPageConfig": {
+      "title": "SeoPageConfig",
+      "description": "Complete per-route SEO, OpenGraph, Twitter Card, Schema.org, FAQ, GEO Summary, Sitemap, and Sitelink metadata.",
+      "type": "object",
+      "properties": {
+        "pageId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "path": { "type": "string", "maxLength": 256 },
+        "category": { "type": "string", "enum": ["core", "pillar", "help", "legal"] },
+        "label": { "type": "string", "maxLength": 160 },
+        "title": { "type": "string", "maxLength": 160 },
+        "description": { "type": "string", "maxLength": 500 },
+        "keywords": { "type": "string", "maxLength": 1000 },
+        "canonicalOverride": { "type": "string", "maxLength": 300 },
+        "robots": { "type": "string", "maxLength": 160 },
+        "h1Override": { "type": "string", "maxLength": 220 },
+        "geoDirectAnswer": { "type": "string", "maxLength": 2000 },
+        "ogTitle": { "type": "string", "maxLength": 160 },
+        "ogDescription": { "type": "string", "maxLength": 500 },
+        "ogType": { "type": "string", "enum": ["website", "article", "product"] },
+        "ogImage": { "type": "string", "maxLength": 400 },
+        "ogImageAlt": { "type": "string", "maxLength": 200 },
+        "twitterCard": { "type": "string", "enum": ["summary_large_image", "summary"] },
+        "twitterTitle": { "type": "string", "maxLength": 160 },
+        "twitterDescription": { "type": "string", "maxLength": 500 },
+        "twitterImage": { "type": "string", "maxLength": 400 },
+        "schemaType": {
+          "type": "string",
+          "enum": ["WebPage", "SoftwareApplication", "ContactPage", "FAQPage", "TechArticle", "AboutPage", "Product", "CollectionPage"]
+        },
+        "schemaPrice": { "type": "string", "maxLength": 32 },
+        "schemaPriceCurrency": { "type": "string", "maxLength": 8 },
+        "customFaqs": { "type": "array" },
+        "includeInSitemap": { "type": "boolean" },
+        "sitemapPriority": { "type": "string", "maxLength": 8 },
+        "sitemapChangefreq": {
+          "type": "string",
+          "enum": ["always", "hourly", "daily", "weekly", "monthly", "yearly", "never"]
+        },
+        "includeInSitelinks": { "type": "boolean" },
+        "updatedBy": { "type": "string", "maxLength": 200 },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["pageId", "path", "category", "label", "title", "description", "robots", "schemaType", "includeInSitemap", "updatedBy", "updatedAt"]
+    },
+    "AdminUser": {
+      "title": "AdminUser",
+      "description": "Authorized admin UID records for SEO Portal management.",
+      "type": "object",
+      "properties": {
+        "email": { "type": "string", "format": "email", "maxLength": 200 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["email", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/help_article_feedback/{articleId}": {
+      "schema": { "$ref": "#/entities/HelpArticleFeedback" },
+      "description": "Help Center helpfulness vote counters per article ID."
+    },
+    "/bug_reports/{bugId}": {
+      "schema": { "$ref": "#/entities/BugReport" },
+      "description": "Bug reports submitted by storefront users."
+    },
+    "/contact_submissions/{contactId}": {
+      "schema": { "$ref": "#/entities/ContactSubmission" },
+      "description": "Merchant onboarding and sales contact submissions."
+    },
+    "/seo_settings/global": {
+      "schema": { "$ref": "#/entities/SeoGlobalSettings" },
+      "description": "Global SEO settings, canonical domain, verification tags, and ordered Sitelinks."
+    },
+    "/seo_settings/published_pages": {
+      "schema": { "$ref": "#/entities/SeoPublishedManifest" },
+      "description": "Consolidated public SEO override dictionary read by SSR and SPA runtime."
+    },
+    "/seo_pages/{pageId}": {
+      "schema": { "$ref": "#/entities/SeoPageConfig" },
+      "description": "Granular per-route SEO configuration documents managed in the SEO Portal."
+    },
+    "/admins/{adminId}": {
+      "schema": { "$ref": "#/entities/AdminUser" },
+      "description": "Admin UID allowlist records."
+    }
+  }
+}

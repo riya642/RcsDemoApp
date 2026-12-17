@@ -1,0 +1,228 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global Safety Net (Default-Deny)
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // Core Primitives
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerifiedUser() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isSeoAdmin() {
+      return isVerifiedUser() && (
+        request.auth.token.email == 'vaibhav@upsellity.com'
+        || exists(/databases/$(database)/documents/admins/$(request.auth.uid))
+      );
+    }
+
+    // Connection validation probe doc (non-sensitive ping)
+    match /test/connection {
+      allow get: if isValidId('connection');
+    }
+
+    // Admin registry (read-only by self or admin)
+    match /admins/{adminId} {
+      allow get: if isVerifiedUser() && isValidId(adminId) && (request.auth.uid == adminId || isSeoAdmin());
+      allow list: if isSeoAdmin() && resource.data.email is string;
+      allow create, update, delete: if false;
+    }
+
+    // Help Center Article Helpfulness Counters
+    function isValidFeedback(data) {
+      return data.keys().hasAll(['yes', 'no'])
+        && data.keys().hasOnly(['yes', 'no'])
+        && data.yes is int && data.yes >= 0 && data.yes <= 1000000
+        && data.no is int && data.no >= 0 && data.no <= 1000000;
+    }
+
+    match /help_article_feedback/{articleId} {
+      allow get: if isValidId(articleId);
+      allow list: if false;
+      allow create: if isValidId(articleId) && isValidFeedback(incoming());
+      allow update: if isValidId(articleId) && isValidFeedback(incoming()) && (
+        isSeoAdmin() || (
+          incoming().diff(existing()).affectedKeys().hasOnly(['yes', 'no'])
+          && incoming().yes >= existing().yes && incoming().yes <= existing().yes + 1
+          && incoming().no >= existing().no && incoming().no <= existing().no + 1
+        )
+      );
+      allow delete: if isSeoAdmin() && isValidId(articleId);
+    }
+
+    // Bug Reports (append-only public create, admin-only read/delete to protect PII)
+    function isValidBugReport(data) {
+      return data.keys().hasAll(['shopifyUrl', 'mobileNumber', 'issueDetails', 'createdAt'])
+        && data.keys().hasOnly([
+          'shopifyUrl', 'mobileNumber', 'issueDetails', 'videoUrl', 'appId', 'taskIds',
+          'spreadsheetUrl', 'spreadsheet_url', 'sheetUrl', 'sheet_url', 'spreadsheetId', 'spreadsheet_id',
+          'createdAt', 'createdAtIso'
+        ])
+        && data.shopifyUrl is string && data.shopifyUrl.size() >= 1 && data.shopifyUrl.size() <= 300
+        && data.mobileNumber is string && data.mobileNumber.size() >= 1 && data.mobileNumber.size() <= 40
+        && data.issueDetails is string && data.issueDetails.size() >= 1 && data.issueDetails.size() <= 5000
+        && (!data.keys().hasAny(['videoUrl']) || (data.videoUrl is string && data.videoUrl.size() <= 500))
+        && (!data.keys().hasAny(['appId']) || (data.appId is string && data.appId.size() <= 128))
+        && (!data.keys().hasAny(['taskIds']) || (data.taskIds is string && data.taskIds.size() <= 500))
+        && (!data.keys().hasAny(['createdAtIso']) || (data.createdAtIso is string && data.createdAtIso.size() <= 64))
+        && data.createdAt == request.time;
+    }
+
+    match /bug_reports/{bugId} {
+      allow get: if isSeoAdmin() && isValidId(bugId);
+      allow list: if isSeoAdmin() && resource.data.shopifyUrl is string;
+      allow create: if isValidId(bugId) && isValidBugReport(incoming());
+      allow update: if false;
+      allow delete: if isSeoAdmin() && isValidId(bugId);
+    }
+
+    // Contact Submissions (append-only public create, admin-only read/delete to protect PII)
+    function isValidContactSubmission(data) {
+      return data.keys().hasAll(['name', 'phone', 'email', 'companyName', 'createdAt'])
+        && data.keys().hasOnly([
+          'name', 'Name', 'Full Name',
+          'phone', 'Phone', 'Mobile Number',
+          'email', 'Email', 'Email Address',
+          'company', 'Company', 'companyName', 'Company Name', 'Store Name',
+          'recipient', 'timestamp', 'Timestamp', 'type',
+          'spreadsheetUrl', 'spreadsheet_url', 'sheetUrl', 'sheet_url', 'spreadsheetId', 'spreadsheet_id',
+          'createdAt', 'createdAtIso'
+        ])
+        && data.name is string && data.name.size() >= 1 && data.name.size() <= 160
+        && data.phone is string && data.phone.size() >= 1 && data.phone.size() <= 40
+        && data.email is string && data.email.size() >= 3 && data.email.size() <= 200
+        && data.companyName is string && data.companyName.size() >= 1 && data.companyName.size() <= 200
+        && (!data.keys().hasAny(['createdAtIso']) || (data.createdAtIso is string && data.createdAtIso.size() <= 64))
+        && data.createdAt == request.time;
+    }
+
+    match /contact_submissions/{contactId} {
+      allow get: if isSeoAdmin() && isValidId(contactId);
+      allow list: if isSeoAdmin() && resource.data.email is string;
+      allow create: if isValidId(contactId) && isValidContactSubmission(incoming());
+      allow update: if false;
+      allow delete: if isSeoAdmin() && isValidId(contactId);
+    }
+
+    // SEO Settings: 'global' & 'published_pages' are non-PII public website config documents
+    function isValidSeoGlobal(data) {
+      return data.keys().hasAll([
+          'siteName', 'canonicalBaseUrl', 'organizationName',
+          'contactEmail', 'defaultOgImage', 'updatedBy', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'siteName', 'canonicalBaseUrl', 'organizationName', 'organizationDescription',
+          'contactEmail', 'logoUrl', 'defaultOgImage', 'twitterHandle',
+          'googleSiteVerification', 'bingSiteVerification', 'customLlmsIntro',
+          'sameAs', 'sitelinks', 'updatedBy', 'updatedAt'
+        ])
+        && data.siteName is string && data.siteName.size() >= 1 && data.siteName.size() <= 120
+        && data.canonicalBaseUrl is string && data.canonicalBaseUrl.size() >= 8 && data.canonicalBaseUrl.size() <= 200
+        && data.canonicalBaseUrl.matches('^https?://.*')
+        && data.organizationName is string && data.organizationName.size() >= 1 && data.organizationName.size() <= 120
+        && (!data.keys().hasAny(['organizationDescription']) || (data.organizationDescription is string && data.organizationDescription.size() <= 600))
+        && data.contactEmail is string && data.contactEmail.size() >= 3 && data.contactEmail.size() <= 160
+        && (!data.keys().hasAny(['logoUrl']) || (data.logoUrl is string && data.logoUrl.size() <= 300))
+        && data.defaultOgImage is string && data.defaultOgImage.size() <= 300
+        && (!data.keys().hasAny(['twitterHandle']) || (data.twitterHandle is string && data.twitterHandle.size() <= 64))
+        && (!data.keys().hasAny(['googleSiteVerification']) || (data.googleSiteVerification is string && data.googleSiteVerification.size() <= 200))
+        && (!data.keys().hasAny(['bingSiteVerification']) || (data.bingSiteVerification is string && data.bingSiteVerification.size() <= 200))
+        && (!data.keys().hasAny(['customLlmsIntro']) || (data.customLlmsIntro is string && data.customLlmsIntro.size() <= 2000))
+        && (!data.keys().hasAny(['sameAs']) || (data.sameAs is list && data.sameAs.size() <= 10 && (data.sameAs.size() == 0 || data.sameAs[0] is string)))
+        && (!data.keys().hasAny(['sitelinks']) || (data.sitelinks is list && data.sitelinks.size() <= 20 && (data.sitelinks.size() == 0 || data.sitelinks[0] is map)))
+        && data.updatedBy is string && data.updatedBy == request.auth.token.email && data.updatedBy.size() <= 200
+        && data.updatedAt == request.time;
+    }
+
+    function isValidPublishedManifest(data) {
+      return data.keys().hasAll(['pages', 'pageCount', 'updatedBy', 'updatedAt'])
+        && data.keys().hasOnly(['pages', 'pageCount', 'updatedBy', 'updatedAt'])
+        && data.pages is map && data.pages.size() <= 300
+        && data.pageCount is int && data.pageCount >= 0 && data.pageCount <= 300
+        && data.updatedBy is string && data.updatedBy == request.auth.token.email && data.updatedBy.size() <= 200
+        && data.updatedAt == request.time;
+    }
+
+    match /seo_settings/{settingId} {
+      allow get: if isValidId(settingId) && settingId in ['global', 'published_pages'];
+      allow list: if isSeoAdmin() && resource.data.updatedBy is string;
+      allow create, update: if isSeoAdmin() && isValidId(settingId) && (
+        (settingId == 'global' && isValidSeoGlobal(incoming()))
+        || (settingId == 'published_pages' && isValidPublishedManifest(incoming()))
+      );
+      allow delete: if isSeoAdmin() && isValidId(settingId) && settingId in ['global', 'published_pages'];
+    }
+
+    // Granular Per-Page SEO Configurations (admin-managed, SSR/SPA runtime backed)
+    function isValidSeoPage(data, pageId) {
+      return data.keys().hasAll([
+          'pageId', 'path', 'category', 'label', 'title', 'description',
+          'robots', 'schemaType', 'includeInSitemap', 'updatedBy', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'pageId', 'path', 'category', 'label', 'title', 'description', 'keywords',
+          'canonicalOverride', 'robots', 'h1Override', 'geoDirectAnswer',
+          'ogTitle', 'ogDescription', 'ogType', 'ogImage', 'ogImageAlt',
+          'twitterCard', 'twitterTitle', 'twitterDescription', 'twitterImage',
+          'schemaType', 'schemaPrice', 'schemaPriceCurrency', 'customFaqs',
+          'includeInSitemap', 'sitemapPriority', 'sitemapChangefreq', 'includeInSitelinks',
+          'updatedBy', 'updatedAt'
+        ])
+        && data.pageId is string && data.pageId == pageId && data.pageId.size() <= 128
+        && data.path is string && data.path.size() >= 1 && data.path.size() <= 256
+        && data.category in ['core', 'pillar', 'help', 'legal']
+        && data.label is string && data.label.size() >= 1 && data.label.size() <= 160
+        && data.title is string && data.title.size() >= 1 && data.title.size() <= 160
+        && data.description is string && data.description.size() <= 500
+        && (!data.keys().hasAny(['keywords']) || (data.keywords is string && data.keywords.size() <= 1000))
+        && (!data.keys().hasAny(['canonicalOverride']) || (data.canonicalOverride is string && data.canonicalOverride.size() <= 300))
+        && data.robots is string && data.robots.size() >= 1 && data.robots.size() <= 160
+        && (!data.keys().hasAny(['h1Override']) || (data.h1Override is string && data.h1Override.size() <= 220))
+        && (!data.keys().hasAny(['geoDirectAnswer']) || (data.geoDirectAnswer is string && data.geoDirectAnswer.size() <= 2000))
+        && (!data.keys().hasAny(['ogTitle']) || (data.ogTitle is string && data.ogTitle.size() <= 160))
+        && (!data.keys().hasAny(['ogDescription']) || (data.ogDescription is string && data.ogDescription.size() <= 500))
+        && (!data.keys().hasAny(['ogType']) || data.ogType in ['website', 'article', 'product'])
+        && (!data.keys().hasAny(['ogImage']) || (data.ogImage is string && data.ogImage.size() <= 400))
+        && (!data.keys().hasAny(['ogImageAlt']) || (data.ogImageAlt is string && data.ogImageAlt.size() <= 200))
+        && (!data.keys().hasAny(['twitterCard']) || data.twitterCard in ['summary_large_image', 'summary'])
+        && (!data.keys().hasAny(['twitterTitle']) || (data.twitterTitle is string && data.twitterTitle.size() <= 160))
+        && (!data.keys().hasAny(['twitterDescription']) || (data.twitterDescription is string && data.twitterDescription.size() <= 500))
+        && (!data.keys().hasAny(['twitterImage']) || (data.twitterImage is string && data.twitterImage.size() <= 400))
+        && data.schemaType in ['WebPage', 'SoftwareApplication', 'ContactPage', 'FAQPage', 'TechArticle', 'AboutPage', 'Product', 'CollectionPage']
+        && (!data.keys().hasAny(['schemaPrice']) || (data.schemaPrice is string && data.schemaPrice.size() <= 32))
+        && (!data.keys().hasAny(['schemaPriceCurrency']) || (data.schemaPriceCurrency is string && data.schemaPriceCurrency.size() <= 8))
+        && (!data.keys().hasAny(['customFaqs']) || (data.customFaqs is list && data.customFaqs.size() <= 15 && (data.customFaqs.size() == 0 || data.customFaqs[0] is map)))
+        && data.includeInSitemap is bool
+        && (!data.keys().hasAny(['sitemapPriority']) || (data.sitemapPriority is string && data.sitemapPriority.size() <= 8))
+        && (!data.keys().hasAny(['sitemapChangefreq']) || data.sitemapChangefreq in ['always', 'hourly', 'daily', 'weekly', 'monthly', 'yearly', 'never'])
+        && (!data.keys().hasAny(['includeInSitelinks']) || data.includeInSitelinks is bool)
+        && data.updatedBy is string && data.updatedBy == request.auth.token.email && data.updatedBy.size() <= 200
+        && data.updatedAt == request.time;
+    }
+
+    match /seo_pages/{pageId} {
+      allow get: if isValidId(pageId);
+      allow list: if isSeoAdmin() && resource.data.category in ['core', 'pillar', 'help', 'legal'];
+      allow create, update: if isSeoAdmin() && isValidId(pageId) && isValidSeoPage(incoming(), pageId);
+      allow delete: if isSeoAdmin() && isValidId(pageId);
+    }
+  }
+}

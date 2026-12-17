@@ -1,0 +1,8 @@
+{
+  "name": "Remix Upsellity.Site Final Site",
+  "description": "Enterprise-grade AI-powered Shopify recommendation and upsell engine designed to boost conversions and maximize average order value.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

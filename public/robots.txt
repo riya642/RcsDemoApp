@@ -1,0 +1,187 @@
+# Robots.txt for UpsellityAI - Full Crawler, IndexNow & NLWeb AI Agent Access Enabled
+
+User-agent: *
+Allow: /
+Allow: /api/seo/media/
+Allow: /.well-known/nlweb.json
+Allow: /ask
+Allow: /llms.txt
+Allow: /llms-full.txt
+Allow: /sitemap.xml
+Allow: /sitemap-pages.xml
+Allow: /sitemap-products.xml
+Allow: /sitemap-guides.xml
+Allow: /sitemap-legal.xml
+Disallow: /api/
+Disallow: /seo-portal
+Disallow: /admin/
+
+# Google Search
+User-agent: Googlebot
+Allow: /
+Allow: /api/seo/media/
+Allow: /.well-known/nlweb.json
+Allow: /ask
+Allow: /llms.txt
+Allow: /llms-full.txt
+Allow: /sitemap.xml
+Allow: /sitemap-pages.xml
+Allow: /sitemap-products.xml
+Allow: /sitemap-guides.xml
+Allow: /sitemap-legal.xml
+Disallow: /api/
+Disallow: /seo-portal
+Disallow: /admin/
+
+# Bing Search
+User-agent: Bingbot
+Allow: /
+Allow: /api/seo/media/
+Allow: /.well-known/nlweb.json
+Allow: /ask
+Allow: /llms.txt
+Allow: /llms-full.txt
+Allow: /sitemap.xml
+Allow: /sitemap-pages.xml
+Allow: /sitemap-products.xml
+Allow: /sitemap-guides.xml
+Allow: /sitemap-legal.xml
+Disallow: /api/
+Disallow: /seo-portal
+Disallow: /admin/
+
+# OpenAI Search & ChatGPT Crawlers
+User-agent: OAI-SearchBot
+Allow: /
+Allow: /api/seo/media/
+Allow: /.well-known/nlweb.json
+Allow: /ask
+Allow: /llms.txt
+Allow: /llms-full.txt
+Allow: /sitemap.xml
+Allow: /sitemap-pages.xml
+Allow: /sitemap-products.xml
+Allow: /sitemap-guides.xml
+Allow: /sitemap-legal.xml
+Disallow: /api/
+Disallow: /seo-portal
+Disallow: /admin/
+
+User-agent: GPTBot
+Allow: /
+Allow: /api/seo/media/
+Allow: /.well-known/nlweb.json
+Allow: /ask
+Allow: /llms.txt
+Allow: /llms-full.txt
+Allow: /sitemap.xml
+Allow: /sitemap-pages.xml
+Allow: /sitemap-products.xml
+Allow: /sitemap-guides.xml
+Allow: /sitemap-legal.xml
+Disallow: /api/
+Disallow: /seo-portal
+Disallow: /admin/
+
+User-agent: ChatGPT-User
+Allow: /
+Allow: /api/seo/media/
+Allow: /.well-known/nlweb.json
+Allow: /ask
+Allow: /llms.txt
+Allow: /llms-full.txt
+Allow: /sitemap.xml
+Allow: /sitemap-pages.xml
+Allow: /sitemap-products.xml
+Allow: /sitemap-guides.xml
+Allow: /sitemap-legal.xml
+Disallow: /api/
+Disallow: /seo-portal
+Disallow: /admin/
+
+# Google AI Crawlers
+User-agent: Google-Extended
+Allow: /
+Allow: /api/seo/media/
+Allow: /.well-known/nlweb.json
+Allow: /ask
+Allow: /llms.txt
+Allow: /llms-full.txt
+Allow: /sitemap.xml
+Allow: /sitemap-pages.xml
+Allow: /sitemap-products.xml
+Allow: /sitemap-guides.xml
+Allow: /sitemap-legal.xml
+Disallow: /api/
+Disallow: /seo-portal
+Disallow: /admin/
+
+# Anthropic AI Crawlers
+User-agent: Anthropic-ai
+Allow: /
+Allow: /api/seo/media/
+Allow: /.well-known/nlweb.json
+Allow: /ask
+Allow: /llms.txt
+Allow: /llms-full.txt
+Allow: /sitemap.xml
+Allow: /sitemap-pages.xml
+Allow: /sitemap-products.xml
+Allow: /sitemap-guides.xml
+Allow: /sitemap-legal.xml
+Disallow: /api/
+Disallow: /seo-portal
+Disallow: /admin/
+
+User-agent: Claude-Web
+Allow: /
+Allow: /api/seo/media/
+Allow: /.well-known/nlweb.json
+Allow: /ask
+Allow: /llms.txt
+Allow: /llms-full.txt
+Allow: /sitemap.xml
+Allow: /sitemap-pages.xml
+Allow: /sitemap-products.xml
+Allow: /sitemap-guides.xml
+Allow: /sitemap-legal.xml
+Disallow: /api/
+Disallow: /seo-portal
+Disallow: /admin/
+
+# Perplexity AI Crawler
+User-agent: PerplexityBot
+Allow: /
+Allow: /api/seo/media/
+Allow: /.well-known/nlweb.json
+Allow: /ask
+Allow: /llms.txt
+Allow: /llms-full.txt
+Allow: /sitemap.xml
+Allow: /sitemap-pages.xml
+Allow: /sitemap-products.xml
+Allow: /sitemap-guides.xml
+Allow: /sitemap-legal.xml
+Disallow: /api/
+Disallow: /seo-portal
+Disallow: /admin/
+
+# Apple Intelligence Crawler
+User-agent: Applebot-Extended
+Allow: /
+Allow: /api/seo/media/
+Allow: /.well-known/nlweb.json
+Allow: /ask
+Allow: /llms.txt
+Allow: /llms-full.txt
+Allow: /sitemap.xml
+Allow: /sitemap-pages.xml
+Allow: /sitemap-products.xml
+Allow: /sitemap-guides.xml
+Allow: /sitemap-legal.xml
+Disallow: /api/
+Disallow: /seo-portal
+Disallow: /admin/
+
+# XML Sitemap Index (routes to Pages, Products/Pillars, Guides & Legal sitemaps)
+Sitemap: https://www.upsellity.site/sitemap.xml

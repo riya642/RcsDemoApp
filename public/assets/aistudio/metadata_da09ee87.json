@@ -1,0 +1,8 @@
+{
+  "name": "Upsellity — The Commerce OS",
+  "description": "The operating system for modern commerce connecting discovery, precheckout, express checkout, payments, loyalty coins, identity, audiences, and omnichannel campaigns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

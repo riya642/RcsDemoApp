@@ -1,0 +1,1224 @@
+MASTER CREATIVE & DEVELOPMENT BRIEF
+Build the New Upsellity Website — The Commerce OS
+You are an elite combination of:
+
+A world-class digital product designer.
+Apple's product marketing and web experience design team.
+A premium SaaS brand strategist.
+A cinematic advertising creative director.
+A senior frontend architect.
+A conversion rate optimization expert.
+A motion graphics and interaction designer.
+Your task is to completely REIMAGINE, DESIGN AND BUILD the official Upsellity website.
+
+This is not a redesign of an ordinary SaaS website. This is the launch of a premium technology brand that introduces a new category: Commerce OS.
+
+The finished website should feel like a major technology product launch from Apple, Stripe, Linear or a world-class enterprise technology company.
+
+It must communicate that Upsellity is not simply a collection of Shopify applications. It is an integrated operating system that powers every stage of the commerce journey: discovery, engagement, conversion, checkout, payments, loyalty, customer identity, audiences, and marketing.
+
+1. REFERENCE WEBSITES — MANDATORY
+You MUST study these two websites before beginning implementation.
+
+Reference 1: Apple MacBook Pro PROLED XDR Display
+https://www.apple.com/in/macbook-pro/proled-xdr-display/
+
+This is the PRIMARY design and storytelling reference.
+
+Study the following elements:
+
+Hero section composition.
+Oversized typography.
+Cinematic product presentation.
+Dramatic transitions between sections.
+Full-width visual storytelling.
+Deep black and premium gradient backgrounds.
+Scroll-driven animations.
+Product feature highlight sections.
+Individual feature breakdowns.
+Floating product visuals.
+Image and video placement.
+Technical feature demonstrations.
+Immersive comparison sections.
+Smooth transitions and micro-interactions.
+Footer and navigation treatment.
+Recreate the same LEVEL OF DESIGN SOPHISTICATION, visual storytelling, pacing and immersive experience.
+
+IMPORTANT: Use Apple's website as a design and experience reference, not as an asset source. Do not copy Apple's logos, trademarks, proprietary illustrations, exact copy or protected assets. Create an original Upsellity identity and original visual compositions.
+
+Reference 2: Existing Upsellity Website
+https://www.upsellity.site/
+
+Study the current Upsellity brand, positioning, product capabilities, terminology, and existing information.
+
+Preserve accurate product information while completely reimagining the presentation, visual identity and storytelling.
+
+If the website cannot be accessed, use the comprehensive product brief in this prompt as the authoritative source.
+
+Do not omit any major product module or invent unsupported capabilities.
+
+2. BRAND POSITIONING
+Brand name: UPSELLITY
+
+Category: Commerce OS
+
+Primary positioning:
+
+The Operating System for Modern Commerce.
+
+Upsellity connects the entire commerce ecosystem through one intelligent, unified infrastructure.
+
+It helps merchants:
+
+Increase average order value.
+Convert more visitors into buyers.
+Reduce checkout friction.
+Increase prepaid orders.
+Build customer loyalty.
+Identify and understand shoppers.
+Personalize every shopping experience.
+Automate customer engagement.
+Run intelligent marketing campaigns.
+Measure and optimize every interaction.
+The website must sell a BIG IDEA:
+
+"Your store doesn't need more apps. It needs an operating system."
+
+Upsellity should be positioned as the intelligent infrastructure sitting beneath every high-performing commerce experience.
+
+Brand personality
+Sophisticated.
+Technologically advanced.
+Minimal.
+Intelligent.
+Ambitious.
+Trustworthy.
+Premium.
+Futuristic without looking gimmicky.
+Enterprise-ready.
+Conversion obsessed.
+Avoid the typical Shopify-app aesthetic.
+
+Do not make the website look like:
+
+A generic Webflow SaaS template.
+A collection of rectangular feature cards.
+A typical AI startup landing page.
+A crowded dashboard screenshot gallery.
+A colourful gradient-heavy marketing website.
+3. VISUAL IDENTITY AND DESIGN SYSTEM
+Create an original design system for Upsellity.
+
+Overall direction
+Apple-level minimalism combined with the sophistication of Stripe and Linear.
+
+The website should primarily use a premium dark visual identity, balanced with bright, clean product sections.
+
+Colour palette
+Primary background:
+
+Absolute black: #050505
+Deep charcoal: #0B0B0D
+Graphite: #151519
+Light sections:
+
+Warm white: #F7F7F5
+Soft grey: #ECEDEF
+Accent:
+
+Electric violet: #8764FF
+Subtle ultraviolet glow.
+Restrained cool-blue highlights.
+Use accents strategically, not everywhere.
+
+Typography
+Use premium modern typography.
+
+Preferred:
+
+Inter
+Geist
+SF Pro-style typography
+Manrope
+Use:
+
+Extremely large headlines.
+Tight letter spacing.
+Beautiful line breaks.
+Clear typographic hierarchy.
+Generous whitespace.
+Short, impactful supporting copy.
+The hero headline should feel like a technology product announcement.
+
+Design characteristics
+Full-bleed cinematic sections.
+Edge-to-edge product visuals.
+Carefully controlled gradients.
+Glass and translucent UI where appropriate.
+Fine borders.
+Subtle shadows.
+Depth and dimensionality.
+Premium device mockups.
+Smooth parallax.
+Sophisticated hover states.
+Beautiful scroll transitions.
+Consistent spacing.
+Responsive layouts.
+Every section should look deliberately art-directed.
+
+4. WEBSITE ARCHITECTURE
+Build the complete website, not just a hero landing page.
+
+Create the following navigation:
+
+UPSELLITY LOGO
+
+Navigation:
+
+Platform
+Solutions
+Commerce OS
+Resources
+Company
+Right side:
+
+Login
+Book a Demo
+Get Started
+Use a minimal sticky navigation bar with a subtle background transition on scroll.
+
+Build the following pages:
+
+Home
+Commerce OS
+Precheckout
+Express Checkout
+Upsellity Coins
+Upsellity Audiences
+Upsellity Campaigns
+Upsellity Logins
+Upsellity Payments
+Platform / Universal Features
+Contact / Book a Demo
+Every page must have its own polished visual storytelling while maintaining one cohesive brand system.
+
+Use reusable design components.
+
+5. HOMEPAGE — CINEMATIC STORYTELLING
+The homepage is the most important deliverable.
+
+It should feel like a product launch film followed by an immersive exploration of the Commerce OS.
+
+SECTION 1: HERO — INTRODUCING COMMERCE OS
+Background: Absolute black.
+
+Create a visually spectacular hero.
+
+Headline:
+
+Commerce deserves an operating system.
+
+Alternative supporting headline:
+
+"Meet Upsellity. The intelligence behind every interaction, every transaction and every customer."
+
+Supporting copy:
+
+"One unified Commerce OS to turn more shoppers into customers, every checkout into an opportunity, and every transaction into lasting growth."
+
+Primary CTA: Explore Commerce OS
+
+Secondary CTA: Book a Demo
+
+Visual direction:
+
+Create a magnificent, cinematic 3D visualization representing the Upsellity Commerce OS.
+
+Imagine a sophisticated central digital commerce core, surrounded by interconnected layers:
+
+Shopper intelligence.
+Product discovery.
+Recommendations.
+Cart intelligence.
+Express checkout.
+Payments.
+Loyalty coins.
+Audiences.
+Campaigns.
+Customer identity.
+Show these elements connected through elegant animated light paths.
+
+The visualization should communicate that all commerce operations are connected by one intelligent system.
+
+Use slow camera movement, atmospheric lighting, dimensional depth and elegant motion.
+
+The first screen must immediately communicate premium technology.
+
+SECTION 2: COMMERCE OS BRAND FILM
+This is a mandatory, high-priority section.
+
+Create an original cinematic marketing film titled:
+
+"The Future of Commerce Is Connected."
+
+This should NOT be a conventional feature explainer.
+
+It should be a beautiful, emotionally engaging brand film that makes viewers feel the magnitude of what Upsellity represents.
+
+Film concept
+A shopper enters a digital commerce experience.
+
+Products respond intelligently.
+
+Recommendations appear naturally.
+
+A complementary bundle creates a new shopping possibility.
+
+The cart evolves into an intelligent rewards experience.
+
+A single interaction takes the shopper into a frictionless checkout.
+
+Their preferred payment method is recognized.
+
+Coins unlock instant gratification.
+
+Their identity persists across stores.
+
+Behind the scenes, the merchant sees an intelligent ecosystem connecting customers, payments, campaigns and insights.
+
+Finally, all these experiences converge into one beautiful visual representation of Upsellity Commerce OS.
+
+End frame:
+
+UPSELLITY
+
+One OS. Every commerce possibility.
+
+Explore Commerce OS.
+
+Video direction
+Cinematic 4K visual language.
+Premium 3D motion graphics.
+Beautiful transitions.
+Elegant camera movements.
+Macro shots of digital interfaces.
+Glowing particles and connected data paths.
+Sophisticated lighting.
+Deep blacks and controlled violet accents.
+Premium advertising-film quality.
+No cheesy stock footage.
+No generic animated explainer graphics.
+No talking-head presenter.
+Target duration: 35–50 seconds.
+
+The video must autoplay muted, loop when appropriate, and support an accessible playback control.
+
+If video generation is available, create the actual video asset.
+
+If video generation is unavailable, create a high-quality animated cinematic sequence using CSS, SVG, Canvas or WebGL, and make the section video-ready so an actual film can be substituted later.
+
+Never display a fake video player or a broken video placeholder.
+
+SECTION 3: THE COMMERCE PROBLEM
+Headline:
+
+Commerce is connected. Your technology should be too.
+
+Create a visually engaging before-and-after comparison.
+
+Before Upsellity:
+
+Fragmented apps.
+Disconnected customer data.
+Checkout friction.
+Missed cross-sell opportunities.
+Disconnected loyalty.
+Manual campaign workflows.
+Limited personalization.
+After Upsellity:
+
+One connected operating system.
+Unified customer intelligence.
+Intelligent recommendations.
+Seamless checkout.
+Universal loyalty.
+Omnichannel activation.
+Continuous optimization.
+Show fragmented systems visually transforming into one integrated ecosystem.
+
+SECTION 4: INTRODUCING THE COMMERCE OS
+Headline:
+
+Everything your commerce needs. In one OS.
+
+Present the seven major pillars as premium visual experiences.
+
+Precheckout Intelligence
+Express Checkout
+Upsellity Coins
+Upsellity Audiences
+Upsellity Campaigns
+Upsellity Logins
+Upsellity Payments
+Each pillar should have:
+
+A unique cinematic visual.
+An impactful headline.
+A short explanation.
+An interactive feature preview.
+An Explore button.
+Avoid using identical feature cards for all seven modules.
+
+Instead, alternate full-width sections, split-screen layouts, interactive product showcases, and immersive visual compositions.
+
+SECTION 5: PRECHECKOUT INTELLIGENCE
+Headline:
+
+Every interaction is an opportunity.
+
+Supporting copy:
+
+"Turn browsing into buying with intelligent experiences that increase cart value before checkout even begins."
+
+Show an interactive simulated storefront.
+
+Demonstrate:
+
+Frequently bought together.
+Product bundles.
+Add-more recommendations.
+Upgrade recommendations.
+Recently viewed products.
+Gamified cart drawer.
+Milestone rewards.
+Free gifts.
+Promotional video carousels.
+Signup nudges.
+Urgency nudges.
+The interactive storefront should allow users to experience adding products, viewing bundles, unlocking rewards and opening an intelligent cart.
+
+SECTION 6: EXPRESS CHECKOUT
+Headline:
+
+From intent to payment. In a single moment.
+
+Supporting copy:
+
+"Remove unnecessary friction and transform the moment of purchase into a seamless, intelligent checkout experience."
+
+Visual direction:
+
+Create a stunning animated transition from a product page's Add to Cart interaction to a premium one-click checkout interface.
+
+Show:
+
+Known customer recognition.
+Automatic login.
+Saved addresses.
+Preferred payment methods.
+One-click payment.
+Partial prepaid options.
+COD fee mechanisms.
+Upsellity Coins redemption.
+Payment gateway integration.
+Use a simulated Indian ecommerce checkout with realistic ₹ pricing.
+
+Demonstrate the experience rather than merely showing screenshots.
+
+SECTION 7: UPSELLITY COINS
+Headline:
+
+Make every purchase worth more.
+
+Supporting copy:
+
+"One universal loyalty layer that rewards shoppers and brings merchants closer to prepaid commerce."
+
+Create a stunning 3D digital coin visual.
+
+Show coins moving between:
+
+Shopper wallet.
+Merchant storefront.
+Checkout.
+Rewards.
+Redemption.
+Delivery confirmation.
+Include an interactive wallet demonstration.
+
+Explain the redemption mechanism clearly:
+
+Eligible prepaid shoppers receive a discount of 10% or ₹150, whichever is lower.
+The merchant receives a prepaid order.
+Eligible reward coins are credited after successful delivery and completion of the applicable return, exchange and cancellation window.
+Coins are subject to applicable vesting, reversal, haircut and lapse rules if an order is cancelled or returned.
+Clearly distinguish instant discount from post-delivery reward vesting.
+
+Do not suggest that coins are immediately earned as vested rewards at checkout.
+
+SECTION 8: UPSELLITY AUDIENCES
+Headline:
+
+Know every shopper. Even before they log in.
+
+Supporting copy:
+
+"Turn anonymous browsing into actionable customer intelligence."
+
+Visual direction:
+
+Create an immersive animated identity-resolution visualization.
+
+Show an anonymous visitor browsing multiple pages.
+
+Their events connect into a unified profile.
+
+The visitor logs in.
+
+Anonymous behaviour merges into the known customer profile.
+
+The audience becomes actionable.
+
+Show:
+
+Anonymous pixel tracking.
+Identity resolution.
+Profile merging.
+600+ targeting configurations.
+Prompt-based audience creation.
+Audience insights.
+Audience-based feature targeting.
+Omnichannel messaging triggers.
+Include an interactive audience-builder preview with a natural-language prompt:
+
+"Show me visitors who viewed running shoes, added products worth more than ₹2,000 to their cart, but did not purchase."
+
+Show a simulated generated audience with audience size, conversion rate, orders and AOV.
+
+Use illustrative data, clearly labelled as demo data.
+
+SECTION 9: UPSELLITY CAMPAIGNS
+Headline:
+
+One audience. Every channel. One intelligence layer.
+
+Visual direction:
+
+Show one central audience being activated across:
+
+WhatsApp.
+SMS.
+RCS.
+Email.
+Google.
+Meta.
+Programmatic advertising.
+Show connected campaign flows.
+
+Demonstrate a campaign being created, audience selected, channels connected, and performance measured.
+
+Include campaign analytics previews for delivery, failures, clicks and conversions.
+
+SECTION 10: UPSELLITY LOGINS
+Headline:
+
+One identity. Every storefront.
+
+Show a cinematic multi-store customer journey.
+
+A shopper logs into one store with OTP.
+
+They move to another store.
+
+Their recognized identity persists.
+
+Their addresses, orders, returns, exchanges, cancellations and payment preferences remain accessible through the unified experience.
+
+Show:
+
+One-click OTP login.
+Cross-store persistence.
+Unified order management.
+Returns and exchanges.
+Multiple addresses and phone numbers.
+Known payment methods.
+Coin visibility.
+Automated WhatsApp and SMS integration.
+SECTION 11: UPSELLITY PAYMENTS
+Headline:
+
+Payments should accelerate growth. Not slow it down.
+
+Show a premium payment infrastructure visualization.
+
+Explain:
+
+One-click payment gateway integration.
+Competitive partner pricing.
+Checkout synchronization.
+Multi-bank compatibility.
+Dynamic bank offers.
+Faster onboarding.
+Dedicated account management.
+Do not invent specific payment gateway partners or pricing figures.
+
+SECTION 12: THE INTELLIGENCE UNDERNEATH EVERYTHING
+Headline:
+
+Every feature. Every audience. Every experiment. Continuously optimized.
+
+This section explains the universal capabilities powering every layer of Upsellity.
+
+Show an animated product control centre.
+
+Include:
+
+Unlimited feature variants.
+Audience-based targeting.
+Shopify segment integrations.
+Upsellity pixel audiences.
+Custom feature rollouts.
+Traffic allocation.
+A/B testing.
+Variant-specific discounts.
+Real-time coupon rules.
+Codeless configuration.
+Live previews.
+Feature-level reporting and analytics.
+Show an interactive experimentation interface.
+
+Example:
+
+Variant A: Standard product recommendation.
+
+Variant B: AI-powered complementary bundle.
+
+Show a simulated experiment dashboard displaying:
+
+Impressions.
+Unique users.
+Add-to-cart rate.
+Checkout initiation.
+Orders.
+Conversion rate.
+AOV.
+Make it clear that all data shown is illustrative.
+
+SECTION 13: THE COMMERCE OS ECOSYSTEM
+Headline:
+
+Not another app. An entirely new way to run commerce.
+
+Create a beautiful visual ecosystem map.
+
+Place Upsellity Commerce OS at the centre.
+
+Connect:
+
+Storefront.
+Shopper.
+Product discovery.
+Cart.
+Checkout.
+Payments.
+Coins.
+Identity.
+Audiences.
+Campaigns.
+Analytics.
+The visual must show that all these modules work together rather than independently.
+
+SECTION 14: FINAL CTA
+Use a beautiful full-screen dark section.
+
+Headline:
+
+Your next era of commerce starts here.
+
+Supporting copy:
+
+"Build smarter shopping experiences. Remove checkout friction. Turn customer intelligence into measurable growth."
+
+Primary CTA: Book a Demo
+
+Secondary CTA: Explore Commerce OS
+
+Create a beautiful animated Upsellity symbol and a cinematic fade-out.
+
+SECTION 15: FOOTER
+Include:
+
+Upsellity logo.
+Platform.
+Commerce OS.
+Products.
+Solutions.
+Resources.
+Company.
+Contact.
+Login.
+Book a Demo.
+Privacy Policy.
+Terms and Conditions.
+Use a premium, minimal footer.
+
+6. COMPLETE PRODUCT FEATURE INVENTORY
+The following product capabilities are authoritative.
+
+EVERY feature must be represented somewhere on the website.
+
+Do not remove capabilities just because the homepage needs to remain visually minimal.
+
+Use the homepage for storytelling and dedicated product pages for detailed exploration.
+
+A. PRECHECKOUT
+Product Bundles
+Configurable multi-product bundles.
+Buy X, get Y off.
+Quantity and offer-based incentives.
+Increase AOV and add-to-cart activity.
+Frequently Bought Together
+AI-backed complementary recommendations.
+Algorithmic or rule-based bundles.
+Configurable product combinations.
+Product-page cross-selling.
+Gamified Cart Drawer
+Highly customizable slide-out cart.
+12+ customization options.
+Milestone rewards.
+Bundles.
+Discounts.
+Sampling.
+Gifting.
+Interactive cart experience.
+Milestone Progress Bars
+Visual spend and action thresholds.
+Unlockable perks.
+Spend-based rewards.
+Gifts and Rewards Bars
+Real-time progress to free gifts.
+Tier-based incentives.
+Promotional Banners and Video Carousels
+Dynamic promotional graphics.
+Swipeable modules.
+Video content.
+Responsive carousels.
+Nudges
+Recently viewed retargeting.
+Add-more nudges.
+Upgrade nudges.
+Time-bound checkout urgency.
+Account signup nudges.
+B. EXPRESS CHECKOUT
+Express one-click checkout directly after Add to Cart.
+Automatic login for known users.
+Automatic address population.
+Preferred payment preselection.
+Partial prepayments.
+COD fee mechanisms.
+Payment gateway integration.
+Upsellity Coins redemption.
+C. UPSELLITY COINS
+Universal loyalty coins.
+Earn and redeem functionality.
+Universal acceptance across participating Upsellity checkout-enabled merchants.
+Automatic vesting and redemption.
+Zero-touch merchant architecture.
+Prepaid-only discount eligibility.
+10% discount or ₹150, whichever is lower.
+Eligible post-delivery reward credit.
+Return, exchange and cancellation window restrictions.
+Haircut and lapsing mechanisms.
+D. UPSELLITY AUDIENCES
+Anonymous audience pixel tracking.
+Known and anonymous visitor lists.
+Identity resolution.
+Profile merging.
+600+ unique configurations.
+UTM-based segmentation.
+Cart-value segmentation.
+Session-based segmentation.
+Page-view segmentation.
+Natural-language AI audience creation.
+Predefined audience rules.
+Audience size insights.
+Conversion-rate insights.
+Orders and AOV insights.
+Segment-to-feature deployment.
+Omnichannel SMS, WhatsApp and Email triggers.
+E. UPSELLITY CAMPAIGNS
+Unified multi-channel messaging engine.
+WhatsApp.
+SMS.
+RCS.
+Email.
+Google.
+Meta.
+Programmatic advertising.
+One-click channel integrations.
+One-click ad manager audience syncing.
+End-to-end onboarding.
+Template approvals.
+Automated journeys.
+One-time campaigns.
+Recurring campaigns.
+Marketing, service and utility messaging.
+Shopify audience targeting.
+Upsellity audience targeting.
+Delivery analytics.
+Failure analytics.
+Conversion analytics.
+F. UPSELLITY LOGINS
+One-click OTP login.
+Cross-store user persistence.
+Consolidated orders.
+Returns.
+Exchanges.
+Cancellations.
+Store backend integration.
+Automated WhatsApp and SMS.
+Unified coins visibility.
+Multiple addresses.
+Different phone numbers.
+Known last-used payment methods.
+G. UPSELLITY PAYMENTS
+One-click gateway integration.
+Competitive transaction pricing.
+Native checkout synchronization.
+Multi-bank support.
+Dynamic bank offers.
+Rapid onboarding.
+Dedicated account management.
+H. UNIVERSAL FEATURES
+Unlimited feature variants.
+Audience-specific feature versions.
+Shopify audience targeting.
+Upsellity pixel audience targeting.
+Custom traffic allocation.
+Gradual feature rollouts.
+A/B testing.
+Statistical lift measurement.
+Variant-specific discounts.
+Real-time coupon rules.
+Codeless configuration.
+Brand-matched customization.
+Pre-deployment previews.
+Detailed analytics.
+Analytics must support:
+
+Unique users → Page views → Impressions → Add to Cart → Checkout → Order Success.
+
+Reports should be available by feature, variant and audience segment.
+
+7. INDIVIDUAL PRODUCT PAGE DESIGN
+Each product page should use a similar storytelling structure to the Apple reference:
+
+Immersive product-specific hero.
+Product introduction.
+Cinematic visual or video.
+Main capabilities.
+Detailed feature sections.
+Interactive demonstrations.
+Merchant benefits.
+Connected Commerce OS ecosystem.
+Relevant use cases.
+Final CTA.
+Use distinctive visual concepts for each module.
+
+Suggested creative directions:
+
+Precheckout: Dynamic shopping experiences, product movement and interactive cart visuals.
+Express Checkout: A fluid one-click purchase experience.
+Coins: Beautiful dimensional digital coins and wallet animations.
+Audiences: Identity graphs and connected customer profiles.
+Campaigns: Intelligent communication networks.
+Logins: Seamless identity transitions between storefronts.
+Payments: Abstract financial infrastructure and instant transaction visualizations.
+Do not reuse the same generic illustration across product pages.
+
+8. INTERACTIVE PRODUCT DEMONSTRATIONS
+This is extremely important.
+
+Do not make the website merely a static marketing presentation.
+
+Build realistic, working frontend simulations wherever possible.
+
+Demonstration 1: Smart product bundling
+Show a product page with:
+
+Main product.
+Frequently bought together products.
+Bundle discount.
+Add bundle button.
+Allow users to select products and see the total price update.
+
+Demonstration 2: Gamified cart
+Create a working cart drawer.
+
+Example:
+
+Cart total: ₹1,499.
+Spend ₹2,000 to unlock free shipping.
+Spend ₹2,500 to unlock a free gift.
+Show animated progress.
+Add suggested products.
+Show reward unlocks.
+Use dynamic calculations.
+
+Demonstration 3: Express checkout
+Simulate:
+
+Known customer.
+Saved address.
+Preferred payment.
+Coins redemption.
+Prepaid discount.
+One-click confirmation state.
+Never collect real payment information.
+
+Demonstration 4: Coins wallet
+Show:
+
+Available balance.
+Coins redeemed.
+Discount applied.
+Pending reward coins.
+Vesting status.
+Demonstration 5: AI audiences
+Provide a working prompt input.
+
+Example:
+
+"Find visitors who viewed skincare products at least twice but did not purchase."
+
+Display a simulated audience result and analytics.
+
+Demonstration 6: Campaign engine
+Show an interactive campaign builder with:
+
+Audience selection.
+Channel selection.
+Message preview.
+Campaign performance.
+Demonstration 7: A/B testing
+Allow switching between Variant A and Variant B.
+
+Display a simulated conversion performance comparison.
+
+All interactive demonstrations must actually respond to user interaction.
+
+Clearly label simulated functionality and sample data. Do not represent demo functionality as live integrations.
+
+9. CINEMATIC VIDEO AND MOTION DESIGN
+Video is a major differentiator of this website.
+
+Do not restrict video to the homepage.
+
+Wherever a visual feature can benefit from cinematic presentation, use a video or an animated visual.
+
+Priority video sections:
+
+Commerce OS brand film.
+Precheckout experience.
+Express checkout.
+Upsellity Coins.
+Audiences and identity resolution.
+Campaign ecosystem.
+Universal experimentation engine.
+Creative direction
+The videos should feel like premium product advertising.
+
+Think:
+
+Apple's product launch films.
+High-end automotive commercials.
+Premium fintech advertising.
+Architectural visualization.
+Sophisticated technology campaigns.
+Use:
+
+Macro cinematic shots.
+Slow-motion transitions.
+Volumetric lighting.
+Beautiful reflections.
+Elegant particles.
+Smooth camera movement.
+Detailed product UI.
+Premium sound-design-ready pacing.
+IMPORTANT:
+
+The videos should make viewers desire the product.
+
+They should communicate magnificence, sophistication, intelligence and possibility rather than simply listing features.
+
+Use generated original assets or properly licensed assets.
+
+If the video generation tool is unavailable, create a polished motion-based substitute rather than leaving empty sections.
+
+10. ANIMATION AND INTERACTION GUIDELINES
+Use premium, restrained animations.
+
+Required:
+
+Smooth scroll transitions.
+Scroll-triggered section reveals.
+Text masking.
+Parallax.
+Sticky product showcases.
+Animated product layers.
+Hover transformations.
+Interactive tabs.
+Animated progress bars.
+Smooth accordion transitions.
+Video fades.
+Cursor-responsive visual effects where appropriate.
+Elegant loading states.
+Use Framer Motion or GSAP where appropriate.
+
+Avoid:
+
+Excessive bouncing.
+Unnecessary spinning.
+Constant movement.
+Distracting particle overload.
+Excessive neon effects.
+Animation that interferes with reading.
+Support reduced-motion accessibility settings.
+
+Prioritize performance over animation complexity.
+
+11. TECHNICAL IMPLEMENTATION
+Build a production-quality responsive website.
+
+Preferred stack:
+
+React.
+TypeScript.
+Next.js or the environment's supported React framework.
+Tailwind CSS.
+Framer Motion.
+GSAP where necessary.
+Lucide icons.
+Reusable component architecture.
+Use the tools and framework supported by the AI Studio environment if the preferred stack is unavailable.
+
+Technical requirements
+Fully responsive desktop, tablet and mobile.
+Clean component structure.
+Reusable navigation and footer.
+Reusable product page templates.
+Proper routing.
+Working internal navigation.
+Functional CTA buttons.
+Interactive feature demonstrations.
+Optimized image assets.
+Lazy-loaded videos.
+Proper metadata and SEO.
+Open Graph support.
+Accessible semantic HTML.
+Keyboard navigation.
+Reduced-motion support.
+Fast loading.
+No broken links.
+No console errors.
+No horizontal overflow.
+No fake buttons.
+Use modern image formats and responsive image sizing.
+
+Use proper video poster images and graceful fallbacks.
+
+Do not depend on external assets that are likely to break.
+
+12. COPYWRITING DIRECTION
+The copy must be premium, concise and memorable.
+
+Do not dump technical feature descriptions into the homepage.
+
+Translate technical capabilities into powerful outcomes.
+
+Examples:
+
+Instead of: "Frequently bought together bundles with AI."
+
+Use: "Turn one product into a complete purchase."
+
+Instead of: "One-click checkout with address prepopulation."
+
+Use: "From Add to Cart to order confirmed. Without the friction."
+
+Instead of: "Anonymous audience pixel tracking."
+
+Use: "Understand the shopper before they become a customer."
+
+Instead of: "Universal loyalty coin redemption."
+
+Use: "Every purchase creates the next reason to return."
+
+Instead of: "A/B testing and feature variants."
+
+Use: "Every experience can evolve. Every decision can be measured."
+
+Use the following brand vocabulary consistently:
+
+Commerce OS.
+Intelligent commerce.
+Connected experiences.
+Unified intelligence.
+Frictionless checkout.
+Customer intelligence.
+Universal loyalty.
+Continuous optimization.
+Every interaction matters.
+Every transaction is an opportunity.
+Never make unsupported claims about conversion percentages, revenue increases, payment rates or merchant results.
+
+13. CONVERSION STRATEGY
+The website should appeal to:
+
+Shopify merchants.
+D2C brands.
+Ecommerce founders.
+Ecommerce growth leaders.
+Performance marketers.
+Chief technology officers.
+Enterprise commerce teams.
+Primary conversion objective:
+
+Book a Demo.
+
+Secondary conversion objective:
+
+Get Started.
+
+Place CTAs strategically:
+
+Header.
+Hero.
+Commerce OS introduction.
+Product sections.
+Product pages.
+Final CTA.
+Footer.
+Create a beautiful demo-booking experience with a clear contact form.
+
+Use clear placeholder contact information only where actual details have not been provided. Do not invent company addresses, telephone numbers, email addresses, customers, testimonials or integrations.
+
+14. RESPONSIVE DESIGN
+Desktop should deliver the full cinematic experience.
+
+Mobile must be a deliberately designed experience, not a compressed desktop version.
+
+For mobile:
+
+Maintain powerful typography.
+Optimize videos.
+Use swipeable product experiences.
+Simplify complex diagrams.
+Make interactive demonstrations touch-friendly.
+Keep CTAs accessible.
+Ensure navigation works properly.
+Avoid heavy scroll-jacking.
+15. QUALITY BENCHMARK
+Before finishing, evaluate the website against these standards.
+
+
+Dimension	Required standard
+Visual quality	Apple-level design sophistication
+Storytelling	Cinematic product-launch experience
+Product clarity	Every OS module clearly understood
+Motion	Smooth, premium and purposeful
+Interactivity	Working product demonstrations
+Content	Complete and accurate
+Responsive	Desktop, tablet and mobile
+Performance	Fast and optimized
+Conversion	Strong demo-booking journey
+Brand identity	Recognizable and consistent
+Ask yourself:
+
+Does the first screen make Upsellity feel like a major technology company?
+Does the Commerce OS concept become immediately understandable?
+Do the visuals make the product feel desirable?
+Does the website feel significantly more premium than a conventional SaaS website?
+Are the individual product features demonstrated rather than merely described?
+Does every major capability have a place?
+Does the website feel like one connected operating system?
+Would a serious ecommerce founder want to book a demo after experiencing it?
+If any answer is no, improve the implementation.
+
+16. EXECUTION INSTRUCTIONS — READ CAREFULLY
+Do not respond with a design proposal.
+
+Do not respond with a wireframe.
+
+Do not just generate a homepage mockup.
+
+ACTUALLY BUILD THE COMPLETE WEBSITE.
+
+Execution sequence:
+
+PHASE 1: Inspect both reference websites, identify the visual direction and understand the product.
+
+PHASE 2: Establish the Upsellity design system, typography, colours, visual assets and reusable components.
+
+PHASE 3: Build the homepage with the cinematic Commerce OS introduction and brand film.
+
+PHASE 4: Build every individual product page.
+
+PHASE 5: Build the interactive product demonstrations.
+
+PHASE 6: Implement animations, navigation, responsive behaviour and conversion flows.
+
+PHASE 7: Test every page, interaction, route and responsive breakpoint.
+
+PHASE 8: Polish the entire website to production-quality standards.
+
+Do not stop after completing the homepage.
+
+If the environment has generation or implementation limits, prioritize a fully functional homepage and reusable product-page architecture first, then complete the remaining pages in subsequent implementation passes.
+
+Do not replace unfinished sections with generic placeholders.
+
+Maintain the same premium visual standard throughout the website.
+
+THE FINAL CREATIVE NORTH STAR
+Imagine Apple launching a completely new category of technology called Commerce OS.
+
+Imagine the visual magnificence of its product launch website.
+
+Now imagine that product is Upsellity.
+
+The website must make people understand one thing:
+
+Commerce doesn't need another app. It needs an operating system.
+
+UPSELLITY. THE COMMERCE OS.
+
+My recommendation: 3 things that will make this website exceptional
+1. Make the Commerce OS film the centrepiece.
+
+Don't settle for a video showing dashboard screenshots and feature labels. The opening film should make Upsellity feel like a revolutionary piece of commerce infrastructure. It should sell the vision before explaining the features.
+
+2. Make product demonstrations interactive.
+
+The gamified cart, one-click checkout, coins wallet and AI audience builder should be simulated as working experiences. This will make the product much easier to understand than static screenshots.
+
+3. Give each module its own visual identity.
+
+For example:
+
+Coins should feel like premium digital financial infrastructure.
+
+Checkout should feel instantaneous and frictionless.
+
+Audiences should feel like an intelligent customer data network.
+
+Campaigns should feel like a connected communication engine.
+
+Precheckout should feel like an intelligent shopping experience.
+
+This will make the website memorable instead of looking like seven SaaS feature pages.
+
+One important implementation tip
+Build the homepage first, approve its visual direction, and then ask AI Studio to build the individual product pages using the same design system. This prevents visual inconsistency and helps maintain quality across a large website.
+
+The ultimate objective: When someone visits Upsellity, they shouldn't think they're looking at another Shopify app. They should feel they're looking at the next generation of commerce technology.
